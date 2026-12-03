@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T00:00:00.000Z",
+  "generatedAt": "2026-12-04T00:00:00.000Z",
   "records": [
     {
       "schemaVersion": 1,
@@ -1747,6 +1747,37 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:1368120",
+      "status": "verified",
+      "names": {
+        "en": "Messy Room Simulator",
+        "zh-CN": "收拾房间模拟器"
+      },
+      "platform": "steam",
+      "platformId": "1368120",
+      "executables": [
+        {
+          "name": "MessyRoomSimulator.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1368120/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1368120 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is MessyRoomSimulator.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-04; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-04"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:1372810",
       "status": "verified",
       "names": {
@@ -1948,6 +1979,37 @@
         }
       ],
       "lastVerified": "2026-11-13"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1593030",
+      "status": "verified",
+      "names": {
+        "en": "Terra Nil",
+        "zh-CN": "伊始之地"
+      },
+      "platform": "steam",
+      "platformId": "1593030",
+      "executables": [
+        {
+          "name": "Terra Nil.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1593030/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1593030 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Terra Nil.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-04; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-04"
     },
     {
       "schemaVersion": 1,
@@ -2844,6 +2906,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:258220",
+      "status": "verified",
+      "names": {
+        "en": "Blood Knights"
+      },
+      "platform": "steam",
+      "platformId": "258220",
+      "executables": [
+        {
+          "name": "BloodKnights.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/258220/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/258220 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is BloodKnights.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-04; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-04"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:264140",
       "status": "verified",
       "names": {
@@ -3207,6 +3299,36 @@
         }
       ],
       "lastVerified": "2026-11-24"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:307230",
+      "status": "verified",
+      "names": {
+        "en": "I, Zombie"
+      },
+      "platform": "steam",
+      "platformId": "307230",
+      "executables": [
+        {
+          "name": "I, Zombie.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/307230/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/307230 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is I, Zombie.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-04; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-04"
     },
     {
       "schemaVersion": 1,
@@ -3752,6 +3874,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:37600",
+      "status": "verified",
+      "names": {
+        "en": "Windosill"
+      },
+      "platform": "steam",
+      "platformId": "37600",
+      "executables": [
+        {
+          "name": "Windosill.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/37600/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/37600 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Windosill.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-04; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-04"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:377160",
       "status": "verified",
       "names": {
@@ -3924,6 +4076,36 @@
         }
       ],
       "lastVerified": "2026-11-13"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:402880",
+      "status": "verified",
+      "names": {
+        "en": "Age of Barbarian Extended Cut"
+      },
+      "platform": "steam",
+      "platformId": "402880",
+      "executables": [
+        {
+          "name": "Age of Barbarian Ex.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/402880/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/402880 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Age of Barbarian Ex.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-04; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-04"
     },
     {
       "schemaVersion": 1,
@@ -4101,6 +4283,36 @@
         }
       ],
       "lastVerified": "2026-11-22"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:449510",
+      "status": "verified",
+      "names": {
+        "en": "The Crow's Eye"
+      },
+      "platform": "steam",
+      "platformId": "449510",
+      "executables": [
+        {
+          "name": "TheCrowsEye.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/449510/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/449510 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is TheCrowsEye.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-04; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-04"
     },
     {
       "schemaVersion": 1,
@@ -4631,6 +4843,37 @@
         }
       ],
       "lastVerified": "2026-11-18"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:600080",
+      "status": "verified",
+      "names": {
+        "en": "Unto The End",
+        "zh-CN": "直到最后"
+      },
+      "platform": "steam",
+      "platformId": "600080",
+      "executables": [
+        {
+          "name": "UntoTheEnd.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/600080/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/600080 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is UntoTheEnd.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-04; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-04"
     },
     {
       "schemaVersion": 1,
@@ -5233,6 +5476,37 @@
         }
       ],
       "lastVerified": "2026-11-13"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:739730",
+      "status": "verified",
+      "names": {
+        "en": "Awe of Despair"
+      },
+      "platform": "steam",
+      "platformId": "739730",
+      "executables": [
+        {
+          "name": "AweOfDespair.exe",
+          "relativePath": "WindowsNoEditor/AweOfDespair.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/739730/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/739730 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is WindowsNoEditor/AweOfDespair.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-04; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-04"
     },
     {
       "schemaVersion": 1,
@@ -5982,6 +6256,36 @@
         }
       ],
       "lastVerified": "2026-11-13"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:994290",
+      "status": "verified",
+      "names": {
+        "en": "Five Day Great Escape 五日大逃亡"
+      },
+      "platform": "steam",
+      "platformId": "994290",
+      "executables": [
+        {
+          "name": "FiveDayEscape.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/994290/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/994290 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is FiveDayEscape.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-04; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-04"
     },
     {
       "schemaVersion": 1,
