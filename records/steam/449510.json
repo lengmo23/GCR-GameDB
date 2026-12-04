@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:449510",
+  "status": "verified",
+  "names": {
+    "en": "The Crow's Eye"
+  },
+  "platform": "steam",
+  "platformId": "449510",
+  "executables": [
+    {
+      "name": "TheCrowsEye.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/449510/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/449510 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is TheCrowsEye.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-04; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-04"
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:2087030",
+  "status": "verified",
+  "names": {
+    "en": "Shatterline"
+  },
+  "platform": "steam",
+  "platformId": "2087030",
+  "executables": [
+    {
+      "name": "Shatterline.exe",
+      "relativePath": "Bin/Shatterline.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/2087030/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/2087030 Steam PICS appinfo: common.type=Game, Windows launch entry 1 on the default branch is Bin/Shatterline.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-05; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-05"
+}

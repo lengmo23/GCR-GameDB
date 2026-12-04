@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:773010",
+  "status": "verified",
+  "names": {
+    "en": "Hunahpu Quest. Mechanoid"
+  },
+  "platform": "steam",
+  "platformId": "773010",
+  "executables": [
+    {
+      "name": "HunahpuQuest_Mechanoid.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/773010/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/773010 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is HunahpuQuest_Mechanoid.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-05; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-05"
+}
