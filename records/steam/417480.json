@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:417480",
+  "status": "verified",
+  "names": {
+    "en": "Marcus Level"
+  },
+  "platform": "steam",
+  "platformId": "417480",
+  "executables": [
+    {
+      "name": "MarcusLevel.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/417480/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/417480 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is MarcusLevel.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-06; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-06"
+}

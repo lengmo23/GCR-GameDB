@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T00:00:00.000Z",
+  "generatedAt": "2026-12-06T00:00:00.000Z",
   "records": [
     {
       "schemaVersion": 1,
@@ -468,6 +468,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:1011000",
+      "status": "verified",
+      "names": {
+        "en": "Infinite Art Museum"
+      },
+      "platform": "steam",
+      "platformId": "1011000",
+      "executables": [
+        {
+          "name": "Infinite Art Museum.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1011000/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1011000 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Infinite Art Museum.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-06; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-06"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:1029550",
       "status": "verified",
       "names": {
@@ -495,6 +525,36 @@
         }
       ],
       "lastVerified": "2026-11-24"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1037420",
+      "status": "verified",
+      "names": {
+        "en": "Hentai Strawberry"
+      },
+      "platform": "steam",
+      "platformId": "1037420",
+      "executables": [
+        {
+          "name": "Hentai Strawberry.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1037420/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1037420 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Hentai Strawberry.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-06; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-06"
     },
     {
       "schemaVersion": 1,
@@ -1386,6 +1446,37 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:1206570",
+      "status": "verified",
+      "names": {
+        "en": "逆光 Sunwards"
+      },
+      "platform": "steam",
+      "platformId": "1206570",
+      "executables": [
+        {
+          "name": "Sunwards.exe",
+          "relativePath": "Sunwards/Sunwards.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1206570/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1206570 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Sunwards/Sunwards.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-06; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-06"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:1221590",
       "status": "verified",
       "names": {
@@ -2070,6 +2161,37 @@
         }
       ],
       "lastVerified": "2026-12-04"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1602080",
+      "status": "verified",
+      "names": {
+        "en": "Soulstice"
+      },
+      "platform": "steam",
+      "platformId": "1602080",
+      "executables": [
+        {
+          "name": "Soulstice.exe",
+          "relativePath": "Soulstice/Binaries/Win64/Soulstice.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1602080/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1602080 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Soulstice/Binaries/Win64/Soulstice.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-06; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-06"
     },
     {
       "schemaVersion": 1,
@@ -3180,6 +3302,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:2749770",
+      "status": "verified",
+      "names": {
+        "en": "Galaxy Burger"
+      },
+      "platform": "steam",
+      "platformId": "2749770",
+      "executables": [
+        {
+          "name": "Galaxy Burger.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/2749770/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/2749770 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Galaxy Burger.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-06; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-06"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:275850",
       "status": "verified",
       "names": {
@@ -3784,6 +3936,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:3352880",
+      "status": "verified",
+      "names": {
+        "en": "Clash Battle Simulator"
+      },
+      "platform": "steam",
+      "platformId": "3352880",
+      "executables": [
+        {
+          "name": "Clash Battle Simulator.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/3352880/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/3352880 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Clash Battle Simulator.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-06; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-06"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:33550",
       "status": "verified",
       "names": {
@@ -4288,6 +4470,36 @@
         }
       ],
       "lastVerified": "2026-11-27"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:417480",
+      "status": "verified",
+      "names": {
+        "en": "Marcus Level"
+      },
+      "platform": "steam",
+      "platformId": "417480",
+      "executables": [
+        {
+          "name": "MarcusLevel.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/417480/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/417480 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is MarcusLevel.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-06; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-06"
     },
     {
       "schemaVersion": 1,
@@ -5573,6 +5785,37 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:714370",
+      "status": "verified",
+      "names": {
+        "en": "LEFT ALIVE™"
+      },
+      "platform": "steam",
+      "platformId": "714370",
+      "executables": [
+        {
+          "name": "LEFTALIVE.exe",
+          "relativePath": "game/bin/win/LEFTALIVE.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/714370/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/714370 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is game/bin/win/LEFTALIVE.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-06; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-06"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:723890",
       "status": "verified",
       "names": {
@@ -5987,6 +6230,36 @@
         }
       ],
       "lastVerified": "2026-11-18"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:822900",
+      "status": "verified",
+      "names": {
+        "en": "Trivia Vault: Golf Trivia"
+      },
+      "platform": "steam",
+      "platformId": "822900",
+      "executables": [
+        {
+          "name": "Trivia Vault Golf Trivia.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/822900/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/822900 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Trivia Vault Golf Trivia.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-06; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-06"
     },
     {
       "schemaVersion": 1,
@@ -6497,6 +6770,36 @@
         }
       ],
       "lastVerified": "2026-11-20"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:981260",
+      "status": "verified",
+      "names": {
+        "en": "Love In Drawing"
+      },
+      "platform": "steam",
+      "platformId": "981260",
+      "executables": [
+        {
+          "name": "Love In Drawing.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/981260/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/981260 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Love In Drawing.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-06; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-06"
     },
     {
       "schemaVersion": 1,

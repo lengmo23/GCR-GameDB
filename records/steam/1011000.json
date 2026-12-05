@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:1011000",
+  "status": "verified",
+  "names": {
+    "en": "Infinite Art Museum"
+  },
+  "platform": "steam",
+  "platformId": "1011000",
+  "executables": [
+    {
+      "name": "Infinite Art Museum.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/1011000/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/1011000 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Infinite Art Museum.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-06; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-06"
+}
