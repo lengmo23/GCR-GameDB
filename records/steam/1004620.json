@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:1004620",
+  "status": "verified",
+  "names": {
+    "en": "KungFu Kickball",
+    "zh-CN": "乌龙功夫球"
+  },
+  "platform": "steam",
+  "platformId": "1004620",
+  "executables": [
+    {
+      "name": "KungFuKickball.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/1004620/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/1004620 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is KungFuKickball.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-08; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-08"
+}

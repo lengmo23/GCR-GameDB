@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:668590",
+  "status": "verified",
+  "names": {
+    "en": "Omen Exitio: Plague",
+    "zh-CN": "崩坏之兆：瘟疫"
+  },
+  "platform": "steam",
+  "platformId": "668590",
+  "executables": [
+    {
+      "name": "OmenExitio.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/668590/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/668590 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is OmenExitio.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-08; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-08"
+}
