@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:855640",
+  "status": "verified",
+  "names": {
+    "en": "My Brother Rabbit"
+  },
+  "platform": "steam",
+  "platformId": "855640",
+  "executables": [
+    {
+      "name": "My Brother Rabbit.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/855640/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/855640 Steam PICS appinfo: common.type=Game, Windows launch entry 1 on the default branch is My Brother Rabbit.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-07; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-07"
+}

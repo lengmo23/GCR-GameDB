@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:940680",
+  "status": "verified",
+  "names": {
+    "en": "The Textorcist: The Story of Ray Bibbia",
+    "zh-CN": "驭字修士：雷伊·比庇亚行传"
+  },
+  "platform": "steam",
+  "platformId": "940680",
+  "executables": [
+    {
+      "name": "Textorcist.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/940680/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/940680 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Textorcist.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-07; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-07"
+}

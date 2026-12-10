@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:931650",
+  "status": "verified",
+  "names": {
+    "en": "Braveland Heroes"
+  },
+  "platform": "steam",
+  "platformId": "931650",
+  "executables": [
+    {
+      "name": "braveland_heroes.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/931650/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/931650 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is braveland_heroes.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-08; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-08"
+}

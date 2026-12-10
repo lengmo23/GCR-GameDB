@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:1759380",
+  "status": "verified",
+  "names": {
+    "en": "Bandle Tale: A League of Legends Story",
+    "zh-CN": "《班德尔城物语：英雄联盟外传》"
+  },
+  "platform": "steam",
+  "platformId": "1759380",
+  "executables": [
+    {
+      "name": "Bandle Tale.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/1759380/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/1759380 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Bandle Tale.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-05; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-05"
+}

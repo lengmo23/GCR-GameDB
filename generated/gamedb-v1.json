@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T00:00:00.000Z",
+  "generatedAt": "2026-12-08T00:00:00.000Z",
   "records": [
     {
       "schemaVersion": 1,
@@ -468,6 +468,67 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:1004620",
+      "status": "verified",
+      "names": {
+        "en": "KungFu Kickball",
+        "zh-CN": "乌龙功夫球"
+      },
+      "platform": "steam",
+      "platformId": "1004620",
+      "executables": [
+        {
+          "name": "KungFuKickball.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1004620/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1004620 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is KungFuKickball.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-08; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1011000",
+      "status": "verified",
+      "names": {
+        "en": "Infinite Art Museum"
+      },
+      "platform": "steam",
+      "platformId": "1011000",
+      "executables": [
+        {
+          "name": "Infinite Art Museum.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1011000/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1011000 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Infinite Art Museum.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-06; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-06"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:1029550",
       "status": "verified",
       "names": {
@@ -495,6 +556,66 @@
         }
       ],
       "lastVerified": "2026-11-24"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1035610",
+      "status": "verified",
+      "names": {
+        "en": "Hentai Mosaique Vip Room"
+      },
+      "platform": "steam",
+      "platformId": "1035610",
+      "executables": [
+        {
+          "name": "Hentai Mosaique Vip Room.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1035610/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1035610 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Hentai Mosaique Vip Room.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-07; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1037420",
+      "status": "verified",
+      "names": {
+        "en": "Hentai Strawberry"
+      },
+      "platform": "steam",
+      "platformId": "1037420",
+      "executables": [
+        {
+          "name": "Hentai Strawberry.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1037420/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1037420 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Hentai Strawberry.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-06; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-06"
     },
     {
       "schemaVersion": 1,
@@ -646,6 +767,36 @@
         }
       ],
       "lastVerified": "2026-11-18"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1063980",
+      "status": "verified",
+      "names": {
+        "en": "Hell Architect"
+      },
+      "platform": "steam",
+      "platformId": "1063980",
+      "executables": [
+        {
+          "name": "HellArchitect.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1063980/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1063980 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is HellArchitect.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-05; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-05"
     },
     {
       "schemaVersion": 1,
@@ -1356,6 +1507,37 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:1206570",
+      "status": "verified",
+      "names": {
+        "en": "逆光 Sunwards"
+      },
+      "platform": "steam",
+      "platformId": "1206570",
+      "executables": [
+        {
+          "name": "Sunwards.exe",
+          "relativePath": "Sunwards/Sunwards.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1206570/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1206570 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Sunwards/Sunwards.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-06; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-06"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:1221590",
       "status": "verified",
       "names": {
@@ -1414,6 +1596,37 @@
         }
       ],
       "lastVerified": "2026-11-19"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1239970",
+      "status": "verified",
+      "names": {
+        "en": "The Yolk Street",
+        "zh-CN": "蛋黄人生"
+      },
+      "platform": "steam",
+      "platformId": "1239970",
+      "executables": [
+        {
+          "name": "the_yolk_street.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1239970/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1239970 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is the_yolk_street.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-07; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-07"
     },
     {
       "schemaVersion": 1,
@@ -1507,6 +1720,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:1277930",
+      "status": "verified",
+      "names": {
+        "en": "Riddle Joker"
+      },
+      "platform": "steam",
+      "platformId": "1277930",
+      "executables": [
+        {
+          "name": "RiddleJoker.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1277930/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1277930 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is RiddleJoker.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-08; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:1286680",
       "status": "verified",
       "names": {
@@ -1536,6 +1779,36 @@
         }
       ],
       "lastVerified": "2026-11-20"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1306180",
+      "status": "verified",
+      "names": {
+        "en": "Retrocycles"
+      },
+      "platform": "steam",
+      "platformId": "1306180",
+      "executables": [
+        {
+          "name": "Retrocycles.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1306180/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1306180 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Retrocycles.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-05; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-05"
     },
     {
       "schemaVersion": 1,
@@ -1747,6 +2020,37 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:1368120",
+      "status": "verified",
+      "names": {
+        "en": "Messy Room Simulator",
+        "zh-CN": "收拾房间模拟器"
+      },
+      "platform": "steam",
+      "platformId": "1368120",
+      "executables": [
+        {
+          "name": "MessyRoomSimulator.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1368120/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1368120 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is MessyRoomSimulator.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-04; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-04"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:1372810",
       "status": "verified",
       "names": {
@@ -1951,6 +2255,68 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:1593030",
+      "status": "verified",
+      "names": {
+        "en": "Terra Nil",
+        "zh-CN": "伊始之地"
+      },
+      "platform": "steam",
+      "platformId": "1593030",
+      "executables": [
+        {
+          "name": "Terra Nil.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1593030/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1593030 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Terra Nil.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-04; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-04"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1602080",
+      "status": "verified",
+      "names": {
+        "en": "Soulstice"
+      },
+      "platform": "steam",
+      "platformId": "1602080",
+      "executables": [
+        {
+          "name": "Soulstice.exe",
+          "relativePath": "Soulstice/Binaries/Win64/Soulstice.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1602080/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1602080 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Soulstice/Binaries/Win64/Soulstice.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-06; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-06"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:1667130",
       "status": "verified",
       "names": {
@@ -2068,6 +2434,37 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:1759380",
+      "status": "verified",
+      "names": {
+        "en": "Bandle Tale: A League of Legends Story",
+        "zh-CN": "《班德尔城物语：英雄联盟外传》"
+      },
+      "platform": "steam",
+      "platformId": "1759380",
+      "executables": [
+        {
+          "name": "Bandle Tale.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1759380/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1759380 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Bandle Tale.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-05; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:17710",
       "status": "verified",
       "names": {
@@ -2127,6 +2524,36 @@
         }
       ],
       "lastVerified": "2026-11-13"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1793250",
+      "status": "verified",
+      "names": {
+        "en": "Take Me To The Dungeon!!"
+      },
+      "platform": "steam",
+      "platformId": "1793250",
+      "executables": [
+        {
+          "name": "Take Me To The Dungeon!!.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1793250/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1793250 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Take Me To The Dungeon!!.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-08; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-08"
     },
     {
       "schemaVersion": 1,
@@ -2221,6 +2648,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:1902690",
+      "status": "verified",
+      "names": {
+        "en": "Fate/Samurai Remnant"
+      },
+      "platform": "steam",
+      "platformId": "1902690",
+      "executables": [
+        {
+          "name": "FateSamuraiRemnant.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1902690/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1902690 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is FateSamuraiRemnant.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-07; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:1905180",
       "status": "rejected",
       "names": {
@@ -2296,6 +2753,37 @@
         }
       ],
       "lastVerified": "2026-10-28"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:2087030",
+      "status": "verified",
+      "names": {
+        "en": "Shatterline"
+      },
+      "platform": "steam",
+      "platformId": "2087030",
+      "executables": [
+        {
+          "name": "Shatterline.exe",
+          "relativePath": "Bin/Shatterline.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/2087030/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/2087030 Steam PICS appinfo: common.type=Game, Windows launch entry 1 on the default branch is Bin/Shatterline.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-05; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-05"
     },
     {
       "schemaVersion": 1,
@@ -2844,6 +3332,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:258220",
+      "status": "verified",
+      "names": {
+        "en": "Blood Knights"
+      },
+      "platform": "steam",
+      "platformId": "258220",
+      "executables": [
+        {
+          "name": "BloodKnights.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/258220/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/258220 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is BloodKnights.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-04; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-04"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:264140",
       "status": "verified",
       "names": {
@@ -2963,6 +3481,36 @@
         }
       ],
       "lastVerified": "2026-11-15"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:2749770",
+      "status": "verified",
+      "names": {
+        "en": "Galaxy Burger"
+      },
+      "platform": "steam",
+      "platformId": "2749770",
+      "executables": [
+        {
+          "name": "Galaxy Burger.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/2749770/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/2749770 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Galaxy Burger.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-06; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-06"
     },
     {
       "schemaVersion": 1,
@@ -3149,6 +3697,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:298280",
+      "status": "verified",
+      "names": {
+        "en": "XenoRaptor"
+      },
+      "platform": "steam",
+      "platformId": "298280",
+      "executables": [
+        {
+          "name": "XenoRaptor.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/298280/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/298280 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is XenoRaptor.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-07; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:3032980",
       "status": "verified",
       "names": {
@@ -3207,6 +3785,36 @@
         }
       ],
       "lastVerified": "2026-11-24"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:307230",
+      "status": "verified",
+      "names": {
+        "en": "I, Zombie"
+      },
+      "platform": "steam",
+      "platformId": "307230",
+      "executables": [
+        {
+          "name": "I, Zombie.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/307230/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/307230 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is I, Zombie.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-04; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-04"
     },
     {
       "schemaVersion": 1,
@@ -3360,6 +3968,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:320540",
+      "status": "verified",
+      "names": {
+        "en": "Coffin Dodgers"
+      },
+      "platform": "steam",
+      "platformId": "320540",
+      "executables": [
+        {
+          "name": "CoffinDodgers.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/320540/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/320540 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is CoffinDodgers.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-05; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:3217600",
       "status": "verified",
       "names": {
@@ -3507,6 +4145,36 @@
         }
       ],
       "lastVerified": "2026-11-15"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:3352880",
+      "status": "verified",
+      "names": {
+        "en": "Clash Battle Simulator"
+      },
+      "platform": "steam",
+      "platformId": "3352880",
+      "executables": [
+        {
+          "name": "Clash Battle Simulator.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/3352880/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/3352880 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Clash Battle Simulator.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-06; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-06"
     },
     {
       "schemaVersion": 1,
@@ -3691,6 +4359,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:368950",
+      "status": "verified",
+      "names": {
+        "en": "Jigoku Kisetsukan: Sense of the Seasons"
+      },
+      "platform": "steam",
+      "platformId": "368950",
+      "executables": [
+        {
+          "name": "Jigoku_Kisetsukan.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/368950/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/368950 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Jigoku_Kisetsukan.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-07; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:374320",
       "status": "verified",
       "names": {
@@ -3749,6 +4447,36 @@
         }
       ],
       "lastVerified": "2026-11-15"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:37600",
+      "status": "verified",
+      "names": {
+        "en": "Windosill"
+      },
+      "platform": "steam",
+      "platformId": "37600",
+      "executables": [
+        {
+          "name": "Windosill.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/37600/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/37600 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Windosill.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-04; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-04"
     },
     {
       "schemaVersion": 1,
@@ -3895,6 +4623,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:393430",
+      "status": "verified",
+      "names": {
+        "en": "Ice Lakes"
+      },
+      "platform": "steam",
+      "platformId": "393430",
+      "executables": [
+        {
+          "name": "IceLakes.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/393430/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/393430 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is IceLakes.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-07; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:397540",
       "status": "verified",
       "names": {
@@ -3927,6 +4685,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:402880",
+      "status": "verified",
+      "names": {
+        "en": "Age of Barbarian Extended Cut"
+      },
+      "platform": "steam",
+      "platformId": "402880",
+      "executables": [
+        {
+          "name": "Age of Barbarian Ex.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/402880/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/402880 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Age of Barbarian Ex.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-04; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-04"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:406130",
       "status": "verified",
       "names": {
@@ -3954,6 +4742,67 @@
         }
       ],
       "lastVerified": "2026-11-27"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:416700",
+      "status": "verified",
+      "names": {
+        "en": "5 Minutes Rage - Hatred Edition"
+      },
+      "platform": "steam",
+      "platformId": "416700",
+      "executables": [
+        {
+          "name": "FiveMinutesRage-Win32-Shipping.exe",
+          "relativePath": "FiveMinutesRage/Binaries/Win32/FiveMinutesRage-Win32-Shipping.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/416700/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/416700 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is FiveMinutesRage/Binaries/Win32/FiveMinutesRage-Win32-Shipping.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-08; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:417480",
+      "status": "verified",
+      "names": {
+        "en": "Marcus Level"
+      },
+      "platform": "steam",
+      "platformId": "417480",
+      "executables": [
+        {
+          "name": "MarcusLevel.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/417480/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/417480 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is MarcusLevel.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-06; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-06"
     },
     {
       "schemaVersion": 1,
@@ -4010,6 +4859,36 @@
         }
       ],
       "lastVerified": "2026-11-25"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:421700",
+      "status": "verified",
+      "names": {
+        "en": "Sakura Santa"
+      },
+      "platform": "steam",
+      "platformId": "421700",
+      "executables": [
+        {
+          "name": "Sakura Santa.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/421700/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/421700 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Sakura Santa.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-08; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-08"
     },
     {
       "schemaVersion": 1,
@@ -4101,6 +4980,66 @@
         }
       ],
       "lastVerified": "2026-11-22"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:449510",
+      "status": "verified",
+      "names": {
+        "en": "The Crow's Eye"
+      },
+      "platform": "steam",
+      "platformId": "449510",
+      "executables": [
+        {
+          "name": "TheCrowsEye.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/449510/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/449510 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is TheCrowsEye.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-04; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-04"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:451100",
+      "status": "verified",
+      "names": {
+        "en": "Cubikolor"
+      },
+      "platform": "steam",
+      "platformId": "451100",
+      "executables": [
+        {
+          "name": "cubikolor.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/451100/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/451100 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is cubikolor.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-08; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-08"
     },
     {
       "schemaVersion": 1,
@@ -4340,6 +5279,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:528230",
+      "status": "verified",
+      "names": {
+        "en": "SYNTHETIK: Legion Rising"
+      },
+      "platform": "steam",
+      "platformId": "528230",
+      "executables": [
+        {
+          "name": "Synthetik.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/528230/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/528230 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Synthetik.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-05; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:537340",
       "status": "verified",
       "names": {
@@ -4551,6 +5520,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:573120",
+      "status": "verified",
+      "names": {
+        "en": "Dead In Vinland"
+      },
+      "platform": "steam",
+      "platformId": "573120",
+      "executables": [
+        {
+          "name": "Dead In Vinland.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/573120/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/573120 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Dead In Vinland.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-08; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:578080",
       "status": "verified",
       "names": {
@@ -4631,6 +5630,67 @@
         }
       ],
       "lastVerified": "2026-11-18"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:583150",
+      "status": "verified",
+      "names": {
+        "en": "KART CHASER : THE BOOST VR"
+      },
+      "platform": "steam",
+      "platformId": "583150",
+      "executables": [
+        {
+          "name": "KART CHASER THE BOOST VR.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/583150/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/583150 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is KART CHASER THE BOOST VR.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-08; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:600080",
+      "status": "verified",
+      "names": {
+        "en": "Unto The End",
+        "zh-CN": "直到最后"
+      },
+      "platform": "steam",
+      "platformId": "600080",
+      "executables": [
+        {
+          "name": "UntoTheEnd.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/600080/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/600080 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is UntoTheEnd.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-04; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-04"
     },
     {
       "schemaVersion": 1,
@@ -4967,6 +6027,37 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:668590",
+      "status": "verified",
+      "names": {
+        "en": "Omen Exitio: Plague",
+        "zh-CN": "崩坏之兆：瘟疫"
+      },
+      "platform": "steam",
+      "platformId": "668590",
+      "executables": [
+        {
+          "name": "OmenExitio.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/668590/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/668590 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is OmenExitio.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-08; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:673210",
       "status": "verified",
       "names": {
@@ -5058,6 +6149,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:688130",
+      "status": "verified",
+      "names": {
+        "en": "Pogostuck: Rage With Your Friends"
+      },
+      "platform": "steam",
+      "platformId": "688130",
+      "executables": [
+        {
+          "name": "Pogostuck.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/688130/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/688130 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Pogostuck.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-05; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:704880",
       "status": "verified",
       "names": {
@@ -5115,6 +6236,37 @@
         }
       ],
       "lastVerified": "2026-11-15"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:714370",
+      "status": "verified",
+      "names": {
+        "en": "LEFT ALIVE™"
+      },
+      "platform": "steam",
+      "platformId": "714370",
+      "executables": [
+        {
+          "name": "LEFTALIVE.exe",
+          "relativePath": "game/bin/win/LEFTALIVE.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/714370/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/714370 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is game/bin/win/LEFTALIVE.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-06; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-06"
     },
     {
       "schemaVersion": 1,
@@ -5236,6 +6388,37 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:739730",
+      "status": "verified",
+      "names": {
+        "en": "Awe of Despair"
+      },
+      "platform": "steam",
+      "platformId": "739730",
+      "executables": [
+        {
+          "name": "AweOfDespair.exe",
+          "relativePath": "WindowsNoEditor/AweOfDespair.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/739730/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/739730 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is WindowsNoEditor/AweOfDespair.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-04; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-04"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:761110",
       "status": "verified",
       "names": {
@@ -5294,6 +6477,36 @@
         }
       ],
       "lastVerified": "2026-11-26"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:773010",
+      "status": "verified",
+      "names": {
+        "en": "Hunahpu Quest. Mechanoid"
+      },
+      "platform": "steam",
+      "platformId": "773010",
+      "executables": [
+        {
+          "name": "HunahpuQuest_Mechanoid.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/773010/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/773010 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is HunahpuQuest_Mechanoid.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-05; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-05"
     },
     {
       "schemaVersion": 1,
@@ -5384,6 +6597,66 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:793350",
+      "status": "verified",
+      "names": {
+        "en": "Swarmlake"
+      },
+      "platform": "steam",
+      "platformId": "793350",
+      "executables": [
+        {
+          "name": "Swarmlake.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/793350/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/793350 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Swarmlake.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-07; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:813630",
+      "status": "verified",
+      "names": {
+        "en": "Supraland"
+      },
+      "platform": "steam",
+      "platformId": "813630",
+      "executables": [
+        {
+          "name": "Supraland.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/813630/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/813630 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Supraland.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-05; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:814380",
       "status": "verified",
       "names": {
@@ -5441,6 +6714,36 @@
         }
       ],
       "lastVerified": "2026-11-18"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:822900",
+      "status": "verified",
+      "names": {
+        "en": "Trivia Vault: Golf Trivia"
+      },
+      "platform": "steam",
+      "platformId": "822900",
+      "executables": [
+        {
+          "name": "Trivia Vault Golf Trivia.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/822900/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/822900 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Trivia Vault Golf Trivia.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-06; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-06"
     },
     {
       "schemaVersion": 1,
@@ -5504,6 +6807,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:844930",
+      "status": "verified",
+      "names": {
+        "en": "Fox Hime Zero"
+      },
+      "platform": "steam",
+      "platformId": "844930",
+      "executables": [
+        {
+          "name": "FoxHimeZero.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/844930/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/844930 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is FoxHimeZero.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-07; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:848450",
       "status": "verified",
       "names": {
@@ -5562,6 +6895,36 @@
         }
       ],
       "lastVerified": "2026-11-24"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:855640",
+      "status": "verified",
+      "names": {
+        "en": "My Brother Rabbit"
+      },
+      "platform": "steam",
+      "platformId": "855640",
+      "executables": [
+        {
+          "name": "My Brother Rabbit.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/855640/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/855640 Steam PICS appinfo: common.type=Game, Windows launch entry 1 on the default branch is My Brother Rabbit.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-07; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-07"
     },
     {
       "schemaVersion": 1,
@@ -5746,6 +7109,98 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:931650",
+      "status": "verified",
+      "names": {
+        "en": "Braveland Heroes"
+      },
+      "platform": "steam",
+      "platformId": "931650",
+      "executables": [
+        {
+          "name": "braveland_heroes.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/931650/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/931650 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is braveland_heroes.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-08; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:933300",
+      "status": "verified",
+      "names": {
+        "en": "Wuxia Master",
+        "zh-CN": "御侠客"
+      },
+      "platform": "steam",
+      "platformId": "933300",
+      "executables": [
+        {
+          "name": "WuxiaMaster.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/933300/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/933300 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is WuxiaMaster.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-05; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:940680",
+      "status": "verified",
+      "names": {
+        "en": "The Textorcist: The Story of Ray Bibbia",
+        "zh-CN": "驭字修士：雷伊·比庇亚行传"
+      },
+      "platform": "steam",
+      "platformId": "940680",
+      "executables": [
+        {
+          "name": "Textorcist.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/940680/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/940680 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Textorcist.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-07; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:943260",
       "status": "verified",
       "names": {
@@ -5923,6 +7378,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:981260",
+      "status": "verified",
+      "names": {
+        "en": "Love In Drawing"
+      },
+      "platform": "steam",
+      "platformId": "981260",
+      "executables": [
+        {
+          "name": "Love In Drawing.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/981260/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/981260 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Love In Drawing.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-06; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-06"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:981430",
       "status": "verified",
       "names": {
@@ -5982,6 +7467,36 @@
         }
       ],
       "lastVerified": "2026-11-13"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:994290",
+      "status": "verified",
+      "names": {
+        "en": "Five Day Great Escape 五日大逃亡"
+      },
+      "platform": "steam",
+      "platformId": "994290",
+      "executables": [
+        {
+          "name": "FiveDayEscape.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/994290/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/994290 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is FiveDayEscape.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-04; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-04"
     },
     {
       "schemaVersion": 1,

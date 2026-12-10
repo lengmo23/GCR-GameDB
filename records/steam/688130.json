@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:688130",
+  "status": "verified",
+  "names": {
+    "en": "Pogostuck: Rage With Your Friends"
+  },
+  "platform": "steam",
+  "platformId": "688130",
+  "executables": [
+    {
+      "name": "Pogostuck.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/688130/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/688130 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Pogostuck.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-05; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-05"
+}
