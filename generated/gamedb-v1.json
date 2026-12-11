@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T00:00:00.000Z",
+  "generatedAt": "2026-12-12T00:00:00.000Z",
   "records": [
     {
       "schemaVersion": 1,
@@ -797,6 +797,36 @@
         }
       ],
       "lastVerified": "2026-12-05"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1069160",
+      "status": "verified",
+      "names": {
+        "en": "SKALD: Against the Black Priory"
+      },
+      "platform": "steam",
+      "platformId": "1069160",
+      "executables": [
+        {
+          "name": "SKALD Against the Black Priory.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1069160/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1069160 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is SKALD Against the Black Priory.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-12; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-12"
     },
     {
       "schemaVersion": 1,
@@ -3149,6 +3179,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:2357400",
+      "status": "verified",
+      "names": {
+        "en": "Mary Skelter Finale"
+      },
+      "platform": "steam",
+      "platformId": "2357400",
+      "executables": [
+        {
+          "name": "MarySkelterFinale.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/2357400/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/2357400 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is MarySkelterFinale.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-12; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-12"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:2357570",
       "status": "verified",
       "names": {
@@ -3359,6 +3419,36 @@
         }
       ],
       "lastVerified": "2026-11-13"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:250760",
+      "status": "verified",
+      "names": {
+        "en": "Shovel Knight: Treasure Trove"
+      },
+      "platform": "steam",
+      "platformId": "250760",
+      "executables": [
+        {
+          "name": "ShovelKnight.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/250760/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/250760 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is ShovelKnight.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-12; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-12"
     },
     {
       "schemaVersion": 1,
@@ -3815,6 +3905,36 @@
         }
       ],
       "lastVerified": "2026-12-07"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:298600",
+      "status": "verified",
+      "names": {
+        "en": "Lovely Planet"
+      },
+      "platform": "steam",
+      "platformId": "298600",
+      "executables": [
+        {
+          "name": "LovelyPlanet.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/298600/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/298600 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is LovelyPlanet.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-12; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-12"
     },
     {
       "schemaVersion": 1,
@@ -4744,6 +4864,37 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:394510",
+      "status": "verified",
+      "names": {
+        "en": "HELLDIVERS™ Dive Harder Edition"
+      },
+      "platform": "steam",
+      "platformId": "394510",
+      "executables": [
+        {
+          "name": "helldivers.exe",
+          "relativePath": "binaries/x86/helldivers.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/394510/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/394510 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is binaries/x86/helldivers.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-12; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-12"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:397540",
       "status": "verified",
       "names": {
@@ -5164,6 +5315,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:463860",
+      "status": "verified",
+      "names": {
+        "en": "Shadows of Kurgansk"
+      },
+      "platform": "steam",
+      "platformId": "463860",
+      "executables": [
+        {
+          "name": "ShadowsOfKurgansk.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/463860/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/463860 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is ShadowsOfKurgansk.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-12; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-12"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:468490",
       "status": "verified",
       "names": {
@@ -5251,6 +5432,36 @@
         }
       ],
       "lastVerified": "2026-11-25"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:488960",
+      "status": "verified",
+      "names": {
+        "en": "Star Vikings Forever"
+      },
+      "platform": "steam",
+      "platformId": "488960",
+      "executables": [
+        {
+          "name": "StarVikings.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/488960/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/488960 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is StarVikings.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-12; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-12"
     },
     {
       "schemaVersion": 1,
@@ -5937,6 +6148,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:605230",
+      "status": "verified",
+      "names": {
+        "en": "Grey Hack"
+      },
+      "platform": "steam",
+      "platformId": "605230",
+      "executables": [
+        {
+          "name": "Grey Hack.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/605230/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/605230 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Grey Hack.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-12; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-12"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:606000",
       "status": "verified",
       "names": {
@@ -6119,6 +6360,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:641990",
+      "status": "verified",
+      "names": {
+        "en": "The Escapists 2"
+      },
+      "platform": "steam",
+      "platformId": "641990",
+      "executables": [
+        {
+          "name": "TheEscapists2.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/641990/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/641990 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is TheEscapists2.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-12; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-12"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:643880",
       "status": "verified",
       "names": {
@@ -6236,6 +6507,36 @@
         }
       ],
       "lastVerified": "2026-11-19"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:667800",
+      "status": "verified",
+      "names": {
+        "en": "Loco Dojo"
+      },
+      "platform": "steam",
+      "platformId": "667800",
+      "executables": [
+        {
+          "name": "LocoDojo.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/667800/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/667800 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is LocoDojo.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-12; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-12"
     },
     {
       "schemaVersion": 1,
