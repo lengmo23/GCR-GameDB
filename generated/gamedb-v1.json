@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T00:00:00.000Z",
+  "generatedAt": "2026-12-13T00:00:00.000Z",
   "records": [
     {
       "schemaVersion": 1,
@@ -2314,6 +2314,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:1529140",
+      "status": "verified",
+      "names": {
+        "en": "Hero Park"
+      },
+      "platform": "steam",
+      "platformId": "1529140",
+      "executables": [
+        {
+          "name": "HeroPark.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1529140/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1529140 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is HeroPark.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-13; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:1551360",
       "status": "verified",
       "names": {
@@ -3062,6 +3092,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:2250080",
+      "status": "verified",
+      "names": {
+        "en": "The Last Man Survivor"
+      },
+      "platform": "steam",
+      "platformId": "2250080",
+      "executables": [
+        {
+          "name": "The Last Man Survivor.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/2250080/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/2250080 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is The Last Man Survivor.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-13; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:227300",
       "status": "verified",
       "names": {
@@ -3419,6 +3479,66 @@
         }
       ],
       "lastVerified": "2026-11-13"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:243930",
+      "status": "verified",
+      "names": {
+        "en": "Bound By Flame"
+      },
+      "platform": "steam",
+      "platformId": "243930",
+      "executables": [
+        {
+          "name": "BoundByFlame.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/243930/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/243930 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is BoundByFlame.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-13; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:2458210",
+      "status": "verified",
+      "names": {
+        "en": "Tamer Vale"
+      },
+      "platform": "steam",
+      "platformId": "2458210",
+      "executables": [
+        {
+          "name": "TamerVale.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/2458210/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/2458210 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is TamerVale.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-13; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "schemaVersion": 1,
@@ -5852,6 +5972,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:570940",
+      "status": "verified",
+      "names": {
+        "en": "DARK SOULS™: REMASTERED"
+      },
+      "platform": "steam",
+      "platformId": "570940",
+      "executables": [
+        {
+          "name": "DarkSoulsRemastered.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/570940/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/570940 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is DarkSoulsRemastered.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-13; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:570980",
       "status": "verified",
       "names": {
@@ -6053,6 +6203,36 @@
         }
       ],
       "lastVerified": "2026-12-08"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:594050",
+      "status": "verified",
+      "names": {
+        "en": "Red Alliance"
+      },
+      "platform": "steam",
+      "platformId": "594050",
+      "executables": [
+        {
+          "name": "Red Alliance.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/594050/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/594050 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Red Alliance.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-13; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "schemaVersion": 1,
@@ -6719,6 +6899,36 @@
         }
       ],
       "lastVerified": "2026-12-05"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:690790",
+      "status": "verified",
+      "names": {
+        "en": "DiRT Rally 2.0"
+      },
+      "platform": "steam",
+      "platformId": "690790",
+      "executables": [
+        {
+          "name": "dirtrally2.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/690790/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/690790 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is dirtrally2.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-13; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "schemaVersion": 1,
@@ -7591,6 +7801,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:887400",
+      "status": "verified",
+      "names": {
+        "en": "THE GREAT GEOMETRIC MULTIVERSE TOUR"
+      },
+      "platform": "steam",
+      "platformId": "887400",
+      "executables": [
+        {
+          "name": "The Great Geometric Multiverse Tour.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/887400/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/887400 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is The Great Geometric Multiverse Tour.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-13; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:892970",
       "status": "verified",
       "names": {
@@ -7921,6 +8161,37 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:970830",
+      "status": "verified",
+      "names": {
+        "en": "The Dungeon Of Naheulbeuk: The Amulet Of Chaos",
+        "zh-CN": "纳赫鲁博王国地下城：混沌护符"
+      },
+      "platform": "steam",
+      "platformId": "970830",
+      "executables": [
+        {
+          "name": "Naheulbeuk.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/970830/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/970830 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Naheulbeuk.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-13; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:974950",
       "status": "verified",
       "names": {
@@ -8039,6 +8310,36 @@
         }
       ],
       "lastVerified": "2026-11-23"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:984610",
+      "status": "verified",
+      "names": {
+        "en": "Mech Merc Company"
+      },
+      "platform": "steam",
+      "platformId": "984610",
+      "executables": [
+        {
+          "name": "MechMercCompany.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/984610/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/984610 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is MechMercCompany.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-13; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "schemaVersion": 1,
