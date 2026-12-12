@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:394510",
+  "status": "verified",
+  "names": {
+    "en": "HELLDIVERS™ Dive Harder Edition"
+  },
+  "platform": "steam",
+  "platformId": "394510",
+  "executables": [
+    {
+      "name": "helldivers.exe",
+      "relativePath": "binaries/x86/helldivers.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/394510/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/394510 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is binaries/x86/helldivers.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-12; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-12"
+}

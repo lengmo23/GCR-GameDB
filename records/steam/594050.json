@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:594050",
+  "status": "verified",
+  "names": {
+    "en": "Red Alliance"
+  },
+  "platform": "steam",
+  "platformId": "594050",
+  "executables": [
+    {
+      "name": "Red Alliance.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/594050/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/594050 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Red Alliance.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-13; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-13"
+}
