@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:573740",
+  "status": "verified",
+  "names": {
+    "en": "Northern Tale 4"
+  },
+  "platform": "steam",
+  "platformId": "573740",
+  "executables": [
+    {
+      "name": "NorthernTale4.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/573740/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/573740 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is NorthernTale4.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-14; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-14"
+}

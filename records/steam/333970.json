@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:333970",
+  "status": "verified",
+  "names": {
+    "en": "A Druid's Duel"
+  },
+  "platform": "steam",
+  "platformId": "333970",
+  "executables": [
+    {
+      "name": "ADruidsDuel.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/333970/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/333970 Steam PICS appinfo: common.type=Game, Windows launch entry 1 on the default branch is ADruidsDuel.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-14; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-14"
+}

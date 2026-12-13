@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T00:00:00.000Z",
+  "generatedAt": "2026-12-14T00:00:00.000Z",
   "records": [
     {
       "schemaVersion": 1,
@@ -797,6 +797,36 @@
         }
       ],
       "lastVerified": "2026-12-05"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1066780",
+      "status": "verified",
+      "names": {
+        "en": "Transport Fever 2"
+      },
+      "platform": "steam",
+      "platformId": "1066780",
+      "executables": [
+        {
+          "name": "TransportFever2.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1066780/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1066780 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is TransportFever2.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-14; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-14"
     },
     {
       "schemaVersion": 1,
@@ -2464,6 +2494,37 @@
         }
       ],
       "lastVerified": "2026-11-26"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1715280",
+      "status": "verified",
+      "names": {
+        "en": "AirportSim",
+        "zh-CN": "机场：模拟地勤"
+      },
+      "platform": "steam",
+      "platformId": "1715280",
+      "executables": [
+        {
+          "name": "AirportSim.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1715280/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1715280 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is AirportSim.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-14; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-14"
     },
     {
       "schemaVersion": 1,
@@ -4479,6 +4540,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:333970",
+      "status": "verified",
+      "names": {
+        "en": "A Druid's Duel"
+      },
+      "platform": "steam",
+      "platformId": "333970",
+      "executables": [
+        {
+          "name": "ADruidsDuel.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/333970/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/333970 Steam PICS appinfo: common.type=Game, Windows launch entry 1 on the default branch is ADruidsDuel.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-14; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:3352880",
       "status": "verified",
       "names": {
@@ -4717,6 +4808,36 @@
         }
       ],
       "lastVerified": "2026-12-07"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:370550",
+      "status": "verified",
+      "names": {
+        "en": "Sparkle 2"
+      },
+      "platform": "steam",
+      "platformId": "370550",
+      "executables": [
+        {
+          "name": "Sparkle2.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/370550/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/370550 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Sparkle2.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-14; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-14"
     },
     {
       "schemaVersion": 1,
@@ -5012,6 +5133,36 @@
         }
       ],
       "lastVerified": "2026-12-12"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:395930",
+      "status": "verified",
+      "names": {
+        "en": "Farm Frenzy: Heave Ho"
+      },
+      "platform": "steam",
+      "platformId": "395930",
+      "executables": [
+        {
+          "name": "FarmFrenzy_HeaveHo.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/395930/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/395930 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is FarmFrenzy_HeaveHo.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-14; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-14"
     },
     {
       "schemaVersion": 1,
@@ -5555,6 +5706,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:483420",
+      "status": "verified",
+      "names": {
+        "en": "Adam Wolfe"
+      },
+      "platform": "steam",
+      "platformId": "483420",
+      "executables": [
+        {
+          "name": "AdamWolfe.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/483420/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/483420 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is AdamWolfe.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-14; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:488960",
       "status": "verified",
       "names": {
@@ -6059,6 +6240,36 @@
         }
       ],
       "lastVerified": "2026-12-08"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:573740",
+      "status": "verified",
+      "names": {
+        "en": "Northern Tale 4"
+      },
+      "platform": "steam",
+      "platformId": "573740",
+      "executables": [
+        {
+          "name": "NorthernTale4.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/573740/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/573740 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is NorthernTale4.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-14; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-14"
     },
     {
       "schemaVersion": 1,
@@ -6627,6 +6838,36 @@
         }
       ],
       "lastVerified": "2026-11-22"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:656200",
+      "status": "verified",
+      "names": {
+        "en": "电竞俱乐部/ESports Club"
+      },
+      "platform": "steam",
+      "platformId": "656200",
+      "executables": [
+        {
+          "name": "ESports Club.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/656200/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/656200 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is ESports Club.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-14; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-14"
     },
     {
       "schemaVersion": 1,
@@ -7527,6 +7768,36 @@
         }
       ],
       "lastVerified": "2026-12-06"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:828550",
+      "status": "verified",
+      "names": {
+        "en": "Trivia Vault: Hockey Trivia"
+      },
+      "platform": "steam",
+      "platformId": "828550",
+      "executables": [
+        {
+          "name": "Trivia Vault Hockey Trivia.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/828550/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/828550 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Trivia Vault Hockey Trivia.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-14; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-14"
     },
     {
       "schemaVersion": 1,
@@ -8431,6 +8702,36 @@
         }
       ],
       "lastVerified": "2026-11-26"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:995980",
+      "status": "verified",
+      "names": {
+        "en": "Fae Tactics"
+      },
+      "platform": "steam",
+      "platformId": "995980",
+      "executables": [
+        {
+          "name": "fae_tactics.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/995980/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/995980 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is fae_tactics.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-14; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-14"
     },
     {
       "schemaVersion": 1,
