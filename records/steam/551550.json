@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:551550",
+  "status": "verified",
+  "names": {
+    "en": "ASSASSINATION BOX"
+  },
+  "platform": "steam",
+  "platformId": "551550",
+  "executables": [
+    {
+      "name": "ASSASSINATION_BOX-Win32-Shipping.exe",
+      "relativePath": "ASSASSINATION_BOX/Binaries/Win32/ASSASSINATION_BOX-Win32-Shipping.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/551550/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/551550 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is ASSASSINATION_BOX/Binaries/Win32/ASSASSINATION_BOX-Win32-Shipping.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-15; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-15"
+}

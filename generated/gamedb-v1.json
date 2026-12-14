@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T00:00:00.000Z",
+  "generatedAt": "2026-12-15T00:00:00.000Z",
   "records": [
     {
       "schemaVersion": 1,
@@ -707,6 +707,36 @@
         }
       ],
       "lastVerified": "2026-11-26"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1054930",
+      "status": "verified",
+      "names": {
+        "en": "Mine the Gold"
+      },
+      "platform": "steam",
+      "platformId": "1054930",
+      "executables": [
+        {
+          "name": "Mine the Gold.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1054930/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1054930 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Mine the Gold.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-15; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-15"
     },
     {
       "schemaVersion": 1,
@@ -1780,6 +1810,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:1268870",
+      "status": "verified",
+      "names": {
+        "en": "Deskmate Girl"
+      },
+      "platform": "steam",
+      "platformId": "1268870",
+      "executables": [
+        {
+          "name": "DeskmateGirl.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1268870/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1268870 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is DeskmateGirl.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-15; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-15"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:1273710",
       "status": "verified",
       "names": {
@@ -2198,6 +2258,37 @@
         }
       ],
       "lastVerified": "2026-11-28"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1377540",
+      "status": "verified",
+      "names": {
+        "en": "The Viking Way",
+        "zh-CN": "维京之路"
+      },
+      "platform": "steam",
+      "platformId": "1377540",
+      "executables": [
+        {
+          "name": "The Viking Way.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1377540/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1377540 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is The Viking Way.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-15; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-15"
     },
     {
       "schemaVersion": 1,
@@ -2878,6 +2969,37 @@
         }
       ],
       "lastVerified": "2026-10-19"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1929870",
+      "status": "verified",
+      "names": {
+        "en": "Nomad Survival",
+        "zh-CN": "游牧生存"
+      },
+      "platform": "steam",
+      "platformId": "1929870",
+      "executables": [
+        {
+          "name": "Nomad Survival.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1929870/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1929870 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Nomad Survival.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-15; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-15"
     },
     {
       "schemaVersion": 1,
@@ -5646,6 +5768,37 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:47400",
+      "status": "verified",
+      "names": {
+        "en": "Stronghold 3 Gold"
+      },
+      "platform": "steam",
+      "platformId": "47400",
+      "executables": [
+        {
+          "name": "Stronghold3.exe",
+          "relativePath": "bin/win32_release/Stronghold3.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/47400/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/47400 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is bin/win32_release/Stronghold3.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-15; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-15"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:474830",
       "status": "verified",
       "names": {
@@ -6032,6 +6185,37 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:551550",
+      "status": "verified",
+      "names": {
+        "en": "ASSASSINATION BOX"
+      },
+      "platform": "steam",
+      "platformId": "551550",
+      "executables": [
+        {
+          "name": "ASSASSINATION_BOX-Win32-Shipping.exe",
+          "relativePath": "ASSASSINATION_BOX/Binaries/Win32/ASSASSINATION_BOX-Win32-Shipping.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/551550/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/551550 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is ASSASSINATION_BOX/Binaries/Win32/ASSASSINATION_BOX-Win32-Shipping.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-15; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-15"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:559450",
       "status": "verified",
       "names": {
@@ -6119,6 +6303,36 @@
         }
       ],
       "lastVerified": "2026-11-26"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:565720",
+      "status": "verified",
+      "names": {
+        "en": "Pretty Girls Panic!"
+      },
+      "platform": "steam",
+      "platformId": "565720",
+      "executables": [
+        {
+          "name": "PrettyGirlsPanic.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/565720/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/565720 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is PrettyGirlsPanic.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-15; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-15"
     },
     {
       "schemaVersion": 1,
@@ -7173,6 +7387,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:703120",
+      "status": "verified",
+      "names": {
+        "en": "Keeplanet"
+      },
+      "platform": "steam",
+      "platformId": "703120",
+      "executables": [
+        {
+          "name": "keeplanet.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/703120/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/703120 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is keeplanet.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-15; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-15"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:704880",
       "status": "verified",
       "names": {
@@ -7413,6 +7657,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:740090",
+      "status": "verified",
+      "names": {
+        "en": "Lost Grimoires 3: The Forgotten Well"
+      },
+      "platform": "steam",
+      "platformId": "740090",
+      "executables": [
+        {
+          "name": "LostGrimoires3.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/740090/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/740090 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is LostGrimoires3.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-15; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-15"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:761110",
       "status": "verified",
       "names": {
@@ -7648,6 +7922,36 @@
         }
       ],
       "lastVerified": "2026-12-07"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:803040",
+      "status": "verified",
+      "names": {
+        "en": "Master of the Harem Guild"
+      },
+      "platform": "steam",
+      "platformId": "803040",
+      "executables": [
+        {
+          "name": "HaremGuild.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/803040/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/803040 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is HaremGuild.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-15; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-15"
     },
     {
       "schemaVersion": 1,

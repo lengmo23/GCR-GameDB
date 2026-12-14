@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:1377540",
+  "status": "verified",
+  "names": {
+    "en": "The Viking Way",
+    "zh-CN": "维京之路"
+  },
+  "platform": "steam",
+  "platformId": "1377540",
+  "executables": [
+    {
+      "name": "The Viking Way.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/1377540/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/1377540 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is The Viking Way.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-15; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-15"
+}
