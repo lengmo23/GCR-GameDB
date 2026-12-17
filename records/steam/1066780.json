@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:1066780",
+  "status": "verified",
+  "names": {
+    "en": "Transport Fever 2"
+  },
+  "platform": "steam",
+  "platformId": "1066780",
+  "executables": [
+    {
+      "name": "TransportFever2.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/1066780/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/1066780 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is TransportFever2.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-14; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-14"
+}

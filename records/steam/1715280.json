@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:1715280",
+  "status": "verified",
+  "names": {
+    "en": "AirportSim",
+    "zh-CN": "机场：模拟地勤"
+  },
+  "platform": "steam",
+  "platformId": "1715280",
+  "executables": [
+    {
+      "name": "AirportSim.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/1715280/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/1715280 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is AirportSim.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-14; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-14"
+}

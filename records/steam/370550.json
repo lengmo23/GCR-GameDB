@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:370550",
+  "status": "verified",
+  "names": {
+    "en": "Sparkle 2"
+  },
+  "platform": "steam",
+  "platformId": "370550",
+  "executables": [
+    {
+      "name": "Sparkle2.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/370550/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/370550 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Sparkle2.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-14; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-14"
+}

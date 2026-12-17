@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:395930",
+  "status": "verified",
+  "names": {
+    "en": "Farm Frenzy: Heave Ho"
+  },
+  "platform": "steam",
+  "platformId": "395930",
+  "executables": [
+    {
+      "name": "FarmFrenzy_HeaveHo.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/395930/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/395930 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is FarmFrenzy_HeaveHo.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-14; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-14"
+}

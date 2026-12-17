@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:2357400",
+  "status": "verified",
+  "names": {
+    "en": "Mary Skelter Finale"
+  },
+  "platform": "steam",
+  "platformId": "2357400",
+  "executables": [
+    {
+      "name": "MarySkelterFinale.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/2357400/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/2357400 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is MarySkelterFinale.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-12; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-12"
+}
