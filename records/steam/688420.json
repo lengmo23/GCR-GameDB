@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:688420",
+  "status": "verified",
+  "names": {
+    "en": "Bad North: Jotunn Edition",
+    "zh-CN": "绝境北地"
+  },
+  "platform": "steam",
+  "platformId": "688420",
+  "executables": [
+    {
+      "name": "BadNorth.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/688420/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/688420 Steam PICS appinfo: common.type=Game, Windows launch entry 1 on the default branch is BadNorth.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-18; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-18"
+}

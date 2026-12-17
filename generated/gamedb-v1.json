@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T00:00:00.000Z",
+  "generatedAt": "2026-12-18T00:00:00.000Z",
   "records": [
     {
       "schemaVersion": 1,
@@ -435,6 +435,36 @@
         }
       ],
       "lastVerified": "2026-10-19"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1000860",
+      "status": "verified",
+      "names": {
+        "en": "Allspace"
+      },
+      "platform": "steam",
+      "platformId": "1000860",
+      "executables": [
+        {
+          "name": "Allspace.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1000860/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1000860 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Allspace.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-18; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-18"
     },
     {
       "schemaVersion": 1,
@@ -1484,6 +1514,36 @@
         }
       ],
       "lastVerified": "2026-12-11"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1168880",
+      "status": "verified",
+      "names": {
+        "en": "MOLEK-SYNTEZ"
+      },
+      "platform": "steam",
+      "platformId": "1168880",
+      "executables": [
+        {
+          "name": "MOLEK-SYNTEZ.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1168880/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1168880 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is MOLEK-SYNTEZ.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-18; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-18"
     },
     {
       "schemaVersion": 1,
@@ -2857,6 +2917,36 @@
         }
       ],
       "lastVerified": "2026-11-13"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1802870",
+      "status": "verified",
+      "names": {
+        "en": "Secret Pie (Adult Version)"
+      },
+      "platform": "steam",
+      "platformId": "1802870",
+      "executables": [
+        {
+          "name": "SecretPie.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1802870/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1802870 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is SecretPie.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-18; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-18"
     },
     {
       "schemaVersion": 1,
@@ -6005,6 +6095,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:510700",
+      "status": "verified",
+      "names": {
+        "en": "Armor Clash VR"
+      },
+      "platform": "steam",
+      "platformId": "510700",
+      "executables": [
+        {
+          "name": "ArmorClashVR.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/510700/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/510700 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is ArmorClashVR.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-18; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-18"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:524220",
       "status": "verified",
       "names": {
@@ -7357,6 +7477,37 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:688420",
+      "status": "verified",
+      "names": {
+        "en": "Bad North: Jotunn Edition",
+        "zh-CN": "绝境北地"
+      },
+      "platform": "steam",
+      "platformId": "688420",
+      "executables": [
+        {
+          "name": "BadNorth.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/688420/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/688420 Steam PICS appinfo: common.type=Game, Windows launch entry 1 on the default branch is BadNorth.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-18; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-18"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:690790",
       "status": "verified",
       "names": {
@@ -7565,6 +7716,36 @@
         }
       ],
       "lastVerified": "2026-11-18"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:726830",
+      "status": "verified",
+      "names": {
+        "en": "Vacation Simulator"
+      },
+      "platform": "steam",
+      "platformId": "726830",
+      "executables": [
+        {
+          "name": "Vacation Simulator.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/726830/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/726830 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Vacation Simulator.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-18; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-18"
     },
     {
       "schemaVersion": 1,
@@ -8105,6 +8286,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:840010",
+      "status": "verified",
+      "names": {
+        "en": "Garden Paws"
+      },
+      "platform": "steam",
+      "platformId": "840010",
+      "executables": [
+        {
+          "name": "GardenPaws.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/840010/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/840010 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is GardenPaws.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-18; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-18"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:840930",
       "status": "verified",
       "names": {
@@ -8283,6 +8494,67 @@
         }
       ],
       "lastVerified": "2026-12-07"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:857770",
+      "status": "verified",
+      "names": {
+        "en": "The Risers"
+      },
+      "platform": "steam",
+      "platformId": "857770",
+      "executables": [
+        {
+          "name": "The Risers.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/857770/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/857770 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is The Risers.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-18; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-18"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:857950",
+      "status": "verified",
+      "names": {
+        "en": "Incredible Mandy",
+        "zh-CN": "不可思议之梦蝶"
+      },
+      "platform": "steam",
+      "platformId": "857950",
+      "executables": [
+        {
+          "name": "IncredibleMandy.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/857950/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/857950 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is IncredibleMandy.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-18; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-18"
     },
     {
       "schemaVersion": 1,
@@ -8707,6 +8979,36 @@
         }
       ],
       "lastVerified": "2026-11-24"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:951430",
+      "status": "verified",
+      "names": {
+        "en": "Dead Age 2: The Zombie Survival RPG"
+      },
+      "platform": "steam",
+      "platformId": "951430",
+      "executables": [
+        {
+          "name": "DeadAge2.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/951430/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/951430 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is DeadAge2.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-18; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-18"
     },
     {
       "schemaVersion": 1,
