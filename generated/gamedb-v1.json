@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T00:00:00.000Z",
+  "generatedAt": "2026-12-19T00:00:00.000Z",
   "records": [
     {
       "schemaVersion": 1,
@@ -556,6 +556,37 @@
         }
       ],
       "lastVerified": "2026-12-06"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1012410",
+      "status": "verified",
+      "names": {
+        "en": "Extraction Valley"
+      },
+      "platform": "steam",
+      "platformId": "1012410",
+      "executables": [
+        {
+          "name": "ExtractionValley.exe",
+          "relativePath": "ExtractionValley/Binaries/Win64/ExtractionValley.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1012410/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1012410 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is ExtractionValley/Binaries/Win64/ExtractionValley.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-19; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-19"
     },
     {
       "schemaVersion": 1,
@@ -2291,6 +2322,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:1370620",
+      "status": "verified",
+      "names": {
+        "en": "Zodiac Girls"
+      },
+      "platform": "steam",
+      "platformId": "1370620",
+      "executables": [
+        {
+          "name": "Zodiac Girls.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1370620/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1370620 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Zodiac Girls.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-19; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-19"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:1372810",
       "status": "verified",
       "names": {
@@ -2466,6 +2527,37 @@
         }
       ],
       "lastVerified": "2026-11-18"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1435670",
+      "status": "verified",
+      "names": {
+        "en": "Song of Farca",
+        "zh-CN": "罪城骇客"
+      },
+      "platform": "steam",
+      "platformId": "1435670",
+      "executables": [
+        {
+          "name": "Song of Farca.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1435670/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1435670 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Song of Farca.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-19; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-19"
     },
     {
       "schemaVersion": 1,
@@ -3149,6 +3241,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:207020",
+      "status": "verified",
+      "names": {
+        "en": "Bang Bang Racing"
+      },
+      "platform": "steam",
+      "platformId": "207020",
+      "executables": [
+        {
+          "name": "BangBangRacing.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/207020/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/207020 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is BangBangRacing.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-19; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-19"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:2087030",
       "status": "verified",
       "names": {
@@ -3208,6 +3330,37 @@
         }
       ],
       "lastVerified": "2026-11-27"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:2095300",
+      "status": "verified",
+      "names": {
+        "en": "Breakout 13",
+        "zh-CN": "飞越13号房"
+      },
+      "platform": "steam",
+      "platformId": "2095300",
+      "executables": [
+        {
+          "name": "Breakout 13.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/2095300/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/2095300 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Breakout 13.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-19; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-19"
     },
     {
       "schemaVersion": 1,
@@ -3509,6 +3662,36 @@
         }
       ],
       "lastVerified": "2026-11-13"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:2346550",
+      "status": "verified",
+      "names": {
+        "en": "Rise of Eros"
+      },
+      "platform": "steam",
+      "platformId": "2346550",
+      "executables": [
+        {
+          "name": "RiseOfEros.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/2346550/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/2346550 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is RiseOfEros.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-19; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-19"
     },
     {
       "schemaVersion": 1,
@@ -4872,6 +5055,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:357890",
+      "status": "verified",
+      "names": {
+        "en": "Vortex Attack: ボルテックスアタック"
+      },
+      "platform": "steam",
+      "platformId": "357890",
+      "executables": [
+        {
+          "name": "VortexAttack.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/357890/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/357890 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is VortexAttack.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-19; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-19"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:359550",
       "status": "verified",
       "names": {
@@ -5375,6 +5588,36 @@
         }
       ],
       "lastVerified": "2026-12-14"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:397270",
+      "status": "verified",
+      "names": {
+        "en": "A Kiss For The Petals - Remembering How We Met"
+      },
+      "platform": "steam",
+      "platformId": "397270",
+      "executables": [
+        {
+          "name": "RememberingHowWeMet.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/397270/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/397270 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is RememberingHowWeMet.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-19; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-19"
     },
     {
       "schemaVersion": 1,

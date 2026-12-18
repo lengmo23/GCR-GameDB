@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:207020",
+  "status": "verified",
+  "names": {
+    "en": "Bang Bang Racing"
+  },
+  "platform": "steam",
+  "platformId": "207020",
+  "executables": [
+    {
+      "name": "BangBangRacing.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/207020/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/207020 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is BangBangRacing.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-19; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-19"
+}
