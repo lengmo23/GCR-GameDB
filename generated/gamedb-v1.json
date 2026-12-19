@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T00:00:00.000Z",
+  "generatedAt": "2026-12-20T00:00:00.000Z",
   "records": [
     {
       "schemaVersion": 1,
@@ -738,6 +738,37 @@
         }
       ],
       "lastVerified": "2026-11-21"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1045620",
+      "status": "verified",
+      "names": {
+        "en": "Atelier Lulua ~The Scion of Arland~",
+        "zh-CN": "露露亚的炼金工房 ～亚兰德之炼金术士4～"
+      },
+      "platform": "steam",
+      "platformId": "1045620",
+      "executables": [
+        {
+          "name": "Atelier_Lulua.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1045620/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1045620 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Atelier_Lulua.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-20; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-20"
     },
     {
       "schemaVersion": 1,
@@ -1488,6 +1519,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:1153430",
+      "status": "verified",
+      "names": {
+        "en": "Love wish"
+      },
+      "platform": "steam",
+      "platformId": "1153430",
+      "executables": [
+        {
+          "name": "lovewish.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1153430/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1153430 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is lovewish.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-20; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:1153670",
       "status": "verified",
       "names": {
@@ -1807,6 +1868,36 @@
         }
       ],
       "lastVerified": "2026-11-21"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1222870",
+      "status": "verified",
+      "names": {
+        "en": "黄河大合唱 Song of Yellow River"
+      },
+      "platform": "steam",
+      "platformId": "1222870",
+      "executables": [
+        {
+          "name": "song of yellow river.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1222870/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1222870 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is song of yellow river.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-20; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-20"
     },
     {
       "schemaVersion": 1,
@@ -2648,6 +2739,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:1588760",
+      "status": "verified",
+      "names": {
+        "en": "Switchball"
+      },
+      "platform": "steam",
+      "platformId": "1588760",
+      "executables": [
+        {
+          "name": "switchball.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1588760/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1588760 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is switchball.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-20; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:1593030",
       "status": "verified",
       "names": {
@@ -2794,6 +2915,36 @@
         }
       ],
       "lastVerified": "2026-10-28"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1731240",
+      "status": "verified",
+      "names": {
+        "en": "OnlyFuck 2: Scarlett"
+      },
+      "platform": "steam",
+      "platformId": "1731240",
+      "executables": [
+        {
+          "name": "OnlyFuck2 - Scarlett.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1731240/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1731240 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is OnlyFuck2 - Scarlett.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-20; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-20"
     },
     {
       "schemaVersion": 1,
@@ -3814,6 +3965,36 @@
         }
       ],
       "lastVerified": "2026-11-15"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:237850",
+      "status": "verified",
+      "names": {
+        "en": "Dreamfall Chapters"
+      },
+      "platform": "steam",
+      "platformId": "237850",
+      "executables": [
+        {
+          "name": "Dreamfall Chapters.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/237850/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/237850 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Dreamfall Chapters.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-20; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-20"
     },
     {
       "schemaVersion": 1,
@@ -6669,6 +6850,37 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:562480",
+      "status": "verified",
+      "names": {
+        "en": "Corona Blossom Vol.3 Journey to the Stars",
+        "zh-CN": "Corona Blossom-日冕之华- vol.3   跨越星际的旅行"
+      },
+      "platform": "steam",
+      "platformId": "562480",
+      "executables": [
+        {
+          "name": "CoroBlo_vol_3.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/562480/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/562480 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is CoroBlo_vol_3.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-20; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:565720",
       "status": "verified",
       "names": {
@@ -8798,6 +9010,36 @@
         }
       ],
       "lastVerified": "2026-12-18"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:858420",
+      "status": "verified",
+      "names": {
+        "en": "Trivia Vault: Business Trivia"
+      },
+      "platform": "steam",
+      "platformId": "858420",
+      "executables": [
+        {
+          "name": "Trivia Vault Business Trivia.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/858420/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/858420 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Trivia Vault Business Trivia.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-20; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-20"
     },
     {
       "schemaVersion": 1,

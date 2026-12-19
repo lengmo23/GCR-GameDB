@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:1045620",
+  "status": "verified",
+  "names": {
+    "en": "Atelier Lulua ~The Scion of Arland~",
+    "zh-CN": "露露亚的炼金工房 ～亚兰德之炼金术士4～"
+  },
+  "platform": "steam",
+  "platformId": "1045620",
+  "executables": [
+    {
+      "name": "Atelier_Lulua.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/1045620/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/1045620 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Atelier_Lulua.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-20; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-20"
+}

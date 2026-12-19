@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:1588760",
+  "status": "verified",
+  "names": {
+    "en": "Switchball"
+  },
+  "platform": "steam",
+  "platformId": "1588760",
+  "executables": [
+    {
+      "name": "switchball.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/1588760/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/1588760 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is switchball.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-20; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-20"
+}
