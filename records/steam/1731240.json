@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:1731240",
+  "status": "verified",
+  "names": {
+    "en": "OnlyFuck 2: Scarlett"
+  },
+  "platform": "steam",
+  "platformId": "1731240",
+  "executables": [
+    {
+      "name": "OnlyFuck2 - Scarlett.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/1731240/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/1731240 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is OnlyFuck2 - Scarlett.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-20; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-20"
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:858420",
+  "status": "verified",
+  "names": {
+    "en": "Trivia Vault: Business Trivia"
+  },
+  "platform": "steam",
+  "platformId": "858420",
+  "executables": [
+    {
+      "name": "Trivia Vault Business Trivia.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/858420/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/858420 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Trivia Vault Business Trivia.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-20; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-20"
+}
