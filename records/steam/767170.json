@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:767170",
+  "status": "verified",
+  "names": {
+    "en": "Dolphins-cyborgs and open space"
+  },
+  "platform": "steam",
+  "platformId": "767170",
+  "executables": [
+    {
+      "name": "Dolphins-Cyborgs and open space.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/767170/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/767170 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Dolphins-Cyborgs and open space.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-21; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-21"
+}

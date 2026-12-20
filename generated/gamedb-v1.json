@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T00:00:00.000Z",
+  "generatedAt": "2026-12-21T00:00:00.000Z",
   "records": [
     {
       "schemaVersion": 1,
@@ -2144,6 +2144,37 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:1304320",
+      "status": "verified",
+      "names": {
+        "en": "重装无限·Metal Infinite"
+      },
+      "platform": "steam",
+      "platformId": "1304320",
+      "executables": [
+        {
+          "name": "Metal Infinite.exe",
+          "relativePath": "Metal Infinite/Metal Infinite.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1304320/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1304320 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Metal Infinite/Metal Infinite.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-21; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:1306180",
       "status": "verified",
       "names": {
@@ -2293,6 +2324,36 @@
         }
       ],
       "lastVerified": "2026-11-24"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1332720",
+      "status": "verified",
+      "names": {
+        "en": "Thief Simulator 2"
+      },
+      "platform": "steam",
+      "platformId": "1332720",
+      "executables": [
+        {
+          "name": "Thief Simulator 2.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1332720/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1332720 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Thief Simulator 2.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-21; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-21"
     },
     {
       "schemaVersion": 1,
@@ -2621,6 +2682,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:1433340",
+      "status": "verified",
+      "names": {
+        "en": "Happy's Humble Burger Farm"
+      },
+      "platform": "steam",
+      "platformId": "1433340",
+      "executables": [
+        {
+          "name": "Happy's Humble Burger Farm.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1433340/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1433340 Steam PICS appinfo: common.type=Game, Windows launch entry 1 on the default branch is Happy's Humble Burger Farm.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-21; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:1435670",
       "status": "verified",
       "names": {
@@ -2858,6 +2949,37 @@
         }
       ],
       "lastVerified": "2026-11-26"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1707560",
+      "status": "verified",
+      "names": {
+        "en": "Lost Alone Ep.1 - Sorellina"
+      },
+      "platform": "steam",
+      "platformId": "1707560",
+      "executables": [
+        {
+          "name": "Lost Alone Ep. 1 - Sorellina.exe",
+          "relativePath": "windows_content/Lost Alone Ep. 1 - Sorellina.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1707560/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1707560 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is windows_content/Lost Alone Ep. 1 - Sorellina.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-21; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-21"
     },
     {
       "schemaVersion": 1,
@@ -5327,6 +5449,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:360870",
+      "status": "verified",
+      "names": {
+        "en": "Ultimate Tic-Tac-Toe"
+      },
+      "platform": "steam",
+      "platformId": "360870",
+      "executables": [
+        {
+          "name": "UltimTicTacToe.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/360870/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/360870 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is UltimTicTacToe.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-21; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:365020",
       "status": "verified",
       "names": {
@@ -6636,6 +6788,36 @@
         }
       ],
       "lastVerified": "2026-11-22"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:542050",
+      "status": "verified",
+      "names": {
+        "en": "Forgotton Anne"
+      },
+      "platform": "steam",
+      "platformId": "542050",
+      "executables": [
+        {
+          "name": "ForgottonAnne.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/542050/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/542050 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is ForgottonAnne.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-21; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-21"
     },
     {
       "schemaVersion": 1,
@@ -8414,6 +8596,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:767170",
+      "status": "verified",
+      "names": {
+        "en": "Dolphins-cyborgs and open space"
+      },
+      "platform": "steam",
+      "platformId": "767170",
+      "executables": [
+        {
+          "name": "Dolphins-Cyborgs and open space.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/767170/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/767170 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Dolphins-Cyborgs and open space.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-21; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:773010",
       "status": "verified",
       "names": {
@@ -8441,6 +8653,36 @@
         }
       ],
       "lastVerified": "2026-12-05"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:778230",
+      "status": "verified",
+      "names": {
+        "en": "Mighty Gemstones"
+      },
+      "platform": "steam",
+      "platformId": "778230",
+      "executables": [
+        {
+          "name": "MightyGemstones.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/778230/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/778230 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is MightyGemstones.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-21; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-21"
     },
     {
       "schemaVersion": 1,
@@ -9224,6 +9466,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:904820",
+      "status": "verified",
+      "names": {
+        "en": "VR Jogger"
+      },
+      "platform": "steam",
+      "platformId": "904820",
+      "executables": [
+        {
+          "name": "VRJogger.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/904820/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/904820 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is VRJogger.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-21; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:907460",
       "status": "verified",
       "names": {
@@ -9251,6 +9523,36 @@
         }
       ],
       "lastVerified": "2026-11-18"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:922500",
+      "status": "verified",
+      "names": {
+        "en": "KILL la KILL -IF"
+      },
+      "platform": "steam",
+      "platformId": "922500",
+      "executables": [
+        {
+          "name": "KILLlaKILL_IF.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/922500/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/922500 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is KILLlaKILL_IF.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-21; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-21"
     },
     {
       "schemaVersion": 1,
