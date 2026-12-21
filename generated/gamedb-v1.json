@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T00:00:00.000Z",
+  "generatedAt": "2026-12-22T00:00:00.000Z",
   "records": [
     {
       "schemaVersion": 1,
@@ -650,6 +650,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:1036870",
+      "status": "verified",
+      "names": {
+        "en": "Night Catcher"
+      },
+      "platform": "steam",
+      "platformId": "1036870",
+      "executables": [
+        {
+          "name": "Night Catcher.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1036870/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1036870 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Night Catcher.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-22; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-22"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:1037420",
       "status": "verified",
       "names": {
@@ -799,6 +829,36 @@
         }
       ],
       "lastVerified": "2026-11-26"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1052090",
+      "status": "verified",
+      "names": {
+        "en": "Easy hentai puzzle"
+      },
+      "platform": "steam",
+      "platformId": "1052090",
+      "executables": [
+        {
+          "name": "Easy hentai puzzle.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1052090/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1052090 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Easy hentai puzzle.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-22; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-22"
     },
     {
       "schemaVersion": 1,
@@ -1368,6 +1428,36 @@
         }
       ],
       "lastVerified": "2026-12-11"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1129920",
+      "status": "verified",
+      "names": {
+        "en": "Tales From Off-Peak City Vol. 1"
+      },
+      "platform": "steam",
+      "platformId": "1129920",
+      "executables": [
+        {
+          "name": "Tales From Off-Peak City.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1129920/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1129920 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Tales From Off-Peak City.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-22; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-22"
     },
     {
       "schemaVersion": 1,
@@ -1959,6 +2049,36 @@
         }
       ],
       "lastVerified": "2026-12-07"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1244210",
+      "status": "verified",
+      "names": {
+        "en": "Fragile Box"
+      },
+      "platform": "steam",
+      "platformId": "1244210",
+      "executables": [
+        {
+          "name": "Fragile Box.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1244210/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1244210 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Fragile Box.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-22; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-22"
     },
     {
       "schemaVersion": 1,
@@ -3375,6 +3495,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:1889640",
+      "status": "verified",
+      "names": {
+        "en": "The Backrooms: Survival"
+      },
+      "platform": "steam",
+      "platformId": "1889640",
+      "executables": [
+        {
+          "name": "The Backrooms Survival.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1889640/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1889640 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is The Backrooms Survival.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-22; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-22"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:1902690",
       "status": "verified",
       "names": {
@@ -3541,6 +3691,36 @@
         }
       ],
       "lastVerified": "2026-12-19"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:2073790",
+      "status": "verified",
+      "names": {
+        "en": "HeadHorse Legacy"
+      },
+      "platform": "steam",
+      "platformId": "2073790",
+      "executables": [
+        {
+          "name": "HeadHorse Legacy.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/2073790/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/2073790 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is HeadHorse Legacy.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-22; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-22"
     },
     {
       "schemaVersion": 1,
@@ -4817,6 +4997,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:300380",
+      "status": "verified",
+      "names": {
+        "en": "Road Redemption"
+      },
+      "platform": "steam",
+      "platformId": "300380",
+      "executables": [
+        {
+          "name": "RoadRedemption.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/300380/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/300380 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is RoadRedemption.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-22; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-22"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:3032980",
       "status": "verified",
       "names": {
@@ -5476,6 +5686,36 @@
         }
       ],
       "lastVerified": "2026-12-21"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:363970",
+      "status": "verified",
+      "names": {
+        "en": "Clicker Heroes"
+      },
+      "platform": "steam",
+      "platformId": "363970",
+      "executables": [
+        {
+          "name": "Clicker Heroes.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/363970/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/363970 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Clicker Heroes.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-22; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-22"
     },
     {
       "schemaVersion": 1,
@@ -6341,6 +6581,36 @@
         }
       ],
       "lastVerified": "2026-12-08"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:451980",
+      "status": "verified",
+      "names": {
+        "en": "The Body VR: Journey Inside a Cell"
+      },
+      "platform": "steam",
+      "platformId": "451980",
+      "executables": [
+        {
+          "name": "TheBodyVR.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/451980/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/451980 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is TheBodyVR.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-22; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-22"
     },
     {
       "schemaVersion": 1,
@@ -8050,6 +8320,36 @@
         }
       ],
       "lastVerified": "2026-11-28"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:677160",
+      "status": "verified",
+      "names": {
+        "en": "We Were Here Too"
+      },
+      "platform": "steam",
+      "platformId": "677160",
+      "executables": [
+        {
+          "name": "We Were Here Too.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/677160/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/677160 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is We Were Here Too.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-22; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-22"
     },
     {
       "schemaVersion": 1,
