@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T00:00:00.000Z",
+  "generatedAt": "2026-12-23T00:00:00.000Z",
   "records": [
     {
       "schemaVersion": 1,
@@ -859,6 +859,36 @@
         }
       ],
       "lastVerified": "2026-12-22"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1054510",
+      "status": "verified",
+      "names": {
+        "en": "Survivalist: Invisible Strain"
+      },
+      "platform": "steam",
+      "platformId": "1054510",
+      "executables": [
+        {
+          "name": "Survivalist Invisible Strain.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1054510/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1054510 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Survivalist Invisible Strain.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-23; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-23"
     },
     {
       "schemaVersion": 1,
@@ -2169,6 +2199,36 @@
         }
       ],
       "lastVerified": "2026-11-28"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1274140",
+      "status": "verified",
+      "names": {
+        "en": "One Dreamer: Prologue"
+      },
+      "platform": "steam",
+      "platformId": "1274140",
+      "executables": [
+        {
+          "name": "One Dreamer Prologue.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1274140/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1274140 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is One Dreamer Prologue.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-23; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-23"
     },
     {
       "schemaVersion": 1,
@@ -4360,6 +4420,37 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:2417850",
+      "status": "verified",
+      "names": {
+        "en": "Yolk Heroes: A Long Tamago",
+        "zh-CN": "勇者蛋生"
+      },
+      "platform": "steam",
+      "platformId": "2417850",
+      "executables": [
+        {
+          "name": "YolkHeroes.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/2417850/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/2417850 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is YolkHeroes.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-23; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:2420110",
       "status": "verified",
       "names": {
@@ -4663,6 +4754,37 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:2685060",
+      "status": "verified",
+      "names": {
+        "en": "Thunderblade Saga",
+        "zh-CN": "雷剑传说"
+      },
+      "platform": "steam",
+      "platformId": "2685060",
+      "executables": [
+        {
+          "name": "ThunderbladeSaga.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/2685060/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/2685060 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is ThunderbladeSaga.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-23; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:268910",
       "status": "verified",
       "names": {
@@ -4843,6 +4965,37 @@
         }
       ],
       "lastVerified": "2026-11-22"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:288470",
+      "status": "verified",
+      "names": {
+        "en": "Fable Anniversary"
+      },
+      "platform": "steam",
+      "platformId": "288470",
+      "executables": [
+        {
+          "name": "Fable Anniversary.exe",
+          "relativePath": "binaries/Win32/Fable Anniversary.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/288470/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/288470 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is binaries/Win32/Fable Anniversary.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-23; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-23"
     },
     {
       "schemaVersion": 1,
@@ -5538,6 +5691,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:343180",
+      "status": "verified",
+      "names": {
+        "en": "Top Trumps Turbo"
+      },
+      "platform": "steam",
+      "platformId": "343180",
+      "executables": [
+        {
+          "name": "Top Trumps Turbo.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/343180/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/343180 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Top Trumps Turbo.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-23; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:345820",
       "status": "verified",
       "names": {
@@ -5746,6 +5929,36 @@
         }
       ],
       "lastVerified": "2026-11-27"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:365660",
+      "status": "verified",
+      "names": {
+        "en": "OlliOlli2: Welcome to Olliwood"
+      },
+      "platform": "steam",
+      "platformId": "365660",
+      "executables": [
+        {
+          "name": "OlliOlli2.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/365660/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/365660 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is OlliOlli2.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-23; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-23"
     },
     {
       "schemaVersion": 1,
@@ -7867,6 +8080,36 @@
         }
       ],
       "lastVerified": "2026-11-27"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:615010",
+      "status": "verified",
+      "names": {
+        "en": "Runic Rampage - Action RPG"
+      },
+      "platform": "steam",
+      "platformId": "615010",
+      "executables": [
+        {
+          "name": "Runic Rampage.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/615010/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/615010 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Runic Rampage.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-23; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-23"
     },
     {
       "schemaVersion": 1,
@@ -10183,6 +10426,66 @@
         }
       ],
       "lastVerified": "2026-11-18"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:979090",
+      "status": "verified",
+      "names": {
+        "en": "Stunt Simulator Multiplayer"
+      },
+      "platform": "steam",
+      "platformId": "979090",
+      "executables": [
+        {
+          "name": "StuntSimulatorMultiplayer.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/979090/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/979090 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is StuntSimulatorMultiplayer.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-23; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:979790",
+      "status": "verified",
+      "names": {
+        "en": "Change : A Little Story"
+      },
+      "platform": "steam",
+      "platformId": "979790",
+      "executables": [
+        {
+          "name": "Change -A Little Story.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/979790/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/979790 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Change -A Little Story.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-23; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-23"
     },
     {
       "schemaVersion": 1,
