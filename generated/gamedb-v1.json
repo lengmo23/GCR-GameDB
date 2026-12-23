@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T00:00:00.000Z",
+  "generatedAt": "2026-12-24T00:00:00.000Z",
   "records": [
     {
       "schemaVersion": 1,
@@ -495,6 +495,36 @@
         }
       ],
       "lastVerified": "2026-11-26"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1003750",
+      "status": "verified",
+      "names": {
+        "en": "她2 : 我还想再见到你   Her2 : I Want To See You Again"
+      },
+      "platform": "steam",
+      "platformId": "1003750",
+      "executables": [
+        {
+          "name": "I Want To See You Again.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1003750/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1003750 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is I Want To See You Again.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-24; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-24"
     },
     {
       "schemaVersion": 1,
@@ -1012,6 +1042,37 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:1065100",
+      "status": "verified",
+      "names": {
+        "en": "Golden Treasure: The Great Green",
+        "zh-CN": "龙族至宝：广茂之绿 (Golden Treasure: The Great Green)"
+      },
+      "platform": "steam",
+      "platformId": "1065100",
+      "executables": [
+        {
+          "name": "Golden Treasure - The Great Green.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1065100/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1065100 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Golden Treasure - The Great Green.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-24; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:1066780",
       "status": "verified",
       "names": {
@@ -1129,6 +1190,36 @@
         }
       ],
       "lastVerified": "2026-11-25"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1080990",
+      "status": "verified",
+      "names": {
+        "en": "叙事曲2：星空下的诺言 / Ballade2: the Celestial Promise"
+      },
+      "platform": "steam",
+      "platformId": "1080990",
+      "executables": [
+        {
+          "name": "Ballade2.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1080990/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1080990 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Ballade2.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-24; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-24"
     },
     {
       "schemaVersion": 1,
@@ -2112,6 +2203,37 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:1260320",
+      "status": "verified",
+      "names": {
+        "en": "Party Animals",
+        "zh-CN": "猛兽派对"
+      },
+      "platform": "steam",
+      "platformId": "1260320",
+      "executables": [
+        {
+          "name": "PartyAnimals.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1260320/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1260320 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is PartyAnimals.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-24; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:1261130",
       "status": "verified",
       "names": {
@@ -2892,6 +3014,37 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:1434480",
+      "status": "verified",
+      "names": {
+        "en": "Maitetsu:Last Run!!",
+        "zh-CN": "爱上火车-Last Run!!-"
+      },
+      "platform": "steam",
+      "platformId": "1434480",
+      "executables": [
+        {
+          "name": "MaitetsuLastRun.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1434480/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1434480 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is MaitetsuLastRun.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-24; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:1435670",
       "status": "verified",
       "names": {
@@ -3552,6 +3705,36 @@
         }
       ],
       "lastVerified": "2026-11-13"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1868300",
+      "status": "verified",
+      "names": {
+        "en": "American Theft 80s: Prologue"
+      },
+      "platform": "steam",
+      "platformId": "1868300",
+      "executables": [
+        {
+          "name": "American Theft 80s Prologue.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1868300/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1868300 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is American Theft 80s Prologue.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-24; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-24"
     },
     {
       "schemaVersion": 1,
@@ -5631,6 +5814,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:334230",
+      "status": "verified",
+      "names": {
+        "en": "Town of Salem"
+      },
+      "platform": "steam",
+      "platformId": "334230",
+      "executables": [
+        {
+          "name": "TownOfSalem.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/334230/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/334230 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is TownOfSalem.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-24; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:3352880",
       "status": "verified",
       "names": {
@@ -7304,6 +7517,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:543930",
+      "status": "verified",
+      "names": {
+        "en": "Koi Musubi"
+      },
+      "platform": "steam",
+      "platformId": "543930",
+      "executables": [
+        {
+          "name": "Koimusubi.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/543930/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/543930 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Koimusubi.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-24; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:545590",
       "status": "verified",
       "names": {
@@ -8113,6 +8356,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:615350",
+      "status": "verified",
+      "names": {
+        "en": "Scarlett Mysteries: Cursed Child"
+      },
+      "platform": "steam",
+      "platformId": "615350",
+      "executables": [
+        {
+          "name": "ScarlettMysteries.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/615350/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/615350 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is ScarlettMysteries.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-24; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:620",
       "status": "verified",
       "names": {
@@ -8352,6 +8625,36 @@
         }
       ],
       "lastVerified": "2026-12-14"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:658160",
+      "status": "verified",
+      "names": {
+        "en": "ClickRaid"
+      },
+      "platform": "steam",
+      "platformId": "658160",
+      "executables": [
+        {
+          "name": "ClickRaid.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/658160/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/658160 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is ClickRaid.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-24; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-24"
     },
     {
       "schemaVersion": 1,
