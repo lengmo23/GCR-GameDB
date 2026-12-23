@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:288470",
+  "status": "verified",
+  "names": {
+    "en": "Fable Anniversary"
+  },
+  "platform": "steam",
+  "platformId": "288470",
+  "executables": [
+    {
+      "name": "Fable Anniversary.exe",
+      "relativePath": "binaries/Win32/Fable Anniversary.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/288470/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/288470 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is binaries/Win32/Fable Anniversary.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-23; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-23"
+}

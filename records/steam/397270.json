@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:397270",
+  "status": "verified",
+  "names": {
+    "en": "A Kiss For The Petals - Remembering How We Met"
+  },
+  "platform": "steam",
+  "platformId": "397270",
+  "executables": [
+    {
+      "name": "RememberingHowWeMet.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/397270/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/397270 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is RememberingHowWeMet.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-19; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-19"
+}

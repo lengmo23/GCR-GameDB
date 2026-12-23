@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:1370620",
+  "status": "verified",
+  "names": {
+    "en": "Zodiac Girls"
+  },
+  "platform": "steam",
+  "platformId": "1370620",
+  "executables": [
+    {
+      "name": "Zodiac Girls.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/1370620/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/1370620 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Zodiac Girls.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-19; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-19"
+}
