@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:485460",
+  "status": "verified",
+  "names": {
+    "en": "The Banner Saga 3"
+  },
+  "platform": "steam",
+  "platformId": "485460",
+  "executables": [
+    {
+      "name": "The Banner Saga 3.exe",
+      "relativePath": "win32/The Banner Saga 3.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/485460/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/485460 Steam PICS appinfo: common.type=Game, Windows launch entry 1 on the default branch is win32/The Banner Saga 3.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-25; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-25"
+}

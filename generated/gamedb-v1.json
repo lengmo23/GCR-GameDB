@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T00:00:00.000Z",
+  "generatedAt": "2026-12-25T00:00:00.000Z",
   "records": [
     {
       "schemaVersion": 1,
@@ -495,6 +495,36 @@
         }
       ],
       "lastVerified": "2026-11-26"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1001640",
+      "status": "verified",
+      "names": {
+        "en": "Where the Bees Make Honey"
+      },
+      "platform": "steam",
+      "platformId": "1001640",
+      "executables": [
+        {
+          "name": "Where the Bees Make Honey.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1001640/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1001640 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Where the Bees Make Honey.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-25; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-25"
     },
     {
       "schemaVersion": 1,
@@ -2051,6 +2081,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:1212620",
+      "status": "verified",
+      "names": {
+        "en": "Pretty Neko"
+      },
+      "platform": "steam",
+      "platformId": "1212620",
+      "executables": [
+        {
+          "name": "PrettyNeko.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1212620/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1212620 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is PrettyNeko.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-25; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:1221590",
       "status": "verified",
       "names": {
@@ -2535,6 +2595,36 @@
         }
       ],
       "lastVerified": "2026-11-23"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1307780",
+      "status": "verified",
+      "names": {
+        "en": "Kinda Heroes: The cutest RPG ever!"
+      },
+      "platform": "steam",
+      "platformId": "1307780",
+      "executables": [
+        {
+          "name": "Kinda Heroes.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1307780/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1307780 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Kinda Heroes.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-25; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-25"
     },
     {
       "schemaVersion": 1,
@@ -5544,6 +5634,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:312230",
+      "status": "verified",
+      "names": {
+        "en": "Spirits of Xanadu"
+      },
+      "platform": "steam",
+      "platformId": "312230",
+      "executables": [
+        {
+          "name": "Spirits of Xanadu.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/312230/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/312230 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Spirits of Xanadu.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-25; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:312780",
       "status": "verified",
       "names": {
@@ -6172,6 +6292,36 @@
         }
       ],
       "lastVerified": "2026-12-23"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:367520",
+      "status": "verified",
+      "names": {
+        "en": "Hollow Knight"
+      },
+      "platform": "steam",
+      "platformId": "367520",
+      "executables": [
+        {
+          "name": "hollow_knight.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/367520/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/367520 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is hollow_knight.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-25; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-25"
     },
     {
       "schemaVersion": 1,
@@ -6920,6 +7070,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:429680",
+      "status": "verified",
+      "names": {
+        "en": "Spellweaver"
+      },
+      "platform": "steam",
+      "platformId": "429680",
+      "executables": [
+        {
+          "name": "Spellweaver.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/429680/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/429680 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Spellweaver.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-25; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:434570",
       "status": "verified",
       "names": {
@@ -7248,6 +7428,37 @@
         }
       ],
       "lastVerified": "2026-12-14"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:485460",
+      "status": "verified",
+      "names": {
+        "en": "The Banner Saga 3"
+      },
+      "platform": "steam",
+      "platformId": "485460",
+      "executables": [
+        {
+          "name": "The Banner Saga 3.exe",
+          "relativePath": "win32/The Banner Saga 3.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/485460/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/485460 Steam PICS appinfo: common.type=Game, Windows launch entry 1 on the default branch is win32/The Banner Saga 3.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-25; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-25"
     },
     {
       "schemaVersion": 1,
@@ -8111,6 +8322,36 @@
         }
       ],
       "lastVerified": "2026-12-08"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:583270",
+      "status": "verified",
+      "names": {
+        "en": "Cosmic Express"
+      },
+      "platform": "steam",
+      "platformId": "583270",
+      "executables": [
+        {
+          "name": "Cosmic Express.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/583270/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/583270 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Cosmic Express.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-25; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-25"
     },
     {
       "schemaVersion": 1,
@@ -9799,6 +10040,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:823580",
+      "status": "verified",
+      "names": {
+        "en": "Isoland 2 - Ashes of Time"
+      },
+      "platform": "steam",
+      "platformId": "823580",
+      "executables": [
+        {
+          "name": "Isoland2.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/823580/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/823580 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Isoland2.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-25; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:828550",
       "status": "verified",
       "names": {
@@ -10248,6 +10519,36 @@
         }
       ],
       "lastVerified": "2026-12-13"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:890720",
+      "status": "verified",
+      "names": {
+        "en": "In Other Waters"
+      },
+      "platform": "steam",
+      "platformId": "890720",
+      "executables": [
+        {
+          "name": "In Other Waters.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/890720/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/890720 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is In Other Waters.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-25; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-25"
     },
     {
       "schemaVersion": 1,
