@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:890720",
+  "status": "verified",
+  "names": {
+    "en": "In Other Waters"
+  },
+  "platform": "steam",
+  "platformId": "890720",
+  "executables": [
+    {
+      "name": "In Other Waters.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/890720/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/890720 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is In Other Waters.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-25; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-25"
+}

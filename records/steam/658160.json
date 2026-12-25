@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:658160",
+  "status": "verified",
+  "names": {
+    "en": "ClickRaid"
+  },
+  "platform": "steam",
+  "platformId": "658160",
+  "executables": [
+    {
+      "name": "ClickRaid.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/658160/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/658160 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is ClickRaid.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-24; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-24"
+}

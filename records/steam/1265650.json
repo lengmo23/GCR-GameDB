@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:1265650",
+  "status": "verified",
+  "names": {
+    "en": "The Drained Goddess",
+    "zh-CN": "山鬼"
+  },
+  "platform": "steam",
+  "platformId": "1265650",
+  "executables": [
+    {
+      "name": "TheDrainedGoddess.exe",
+      "relativePath": "bin/win_x64_release/TheDrainedGoddess.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/1265650/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/1265650 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is bin/win_x64_release/TheDrainedGoddess.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-26; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-26"
+}
