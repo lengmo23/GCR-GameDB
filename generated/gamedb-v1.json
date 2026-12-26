@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T00:00:00.000Z",
+  "generatedAt": "2026-12-27T00:00:00.000Z",
   "records": [
     {
       "schemaVersion": 1,
@@ -1013,6 +1013,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:1055590",
+      "status": "verified",
+      "names": {
+        "en": "Shuttlecock-H"
+      },
+      "platform": "steam",
+      "platformId": "1055590",
+      "executables": [
+        {
+          "name": "Shuttlecock-H.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1055590/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1055590 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Shuttlecock-H.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-27; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:105600",
       "status": "verified",
       "names": {
@@ -1994,6 +2024,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:1175970",
+      "status": "verified",
+      "names": {
+        "en": "Hibiscus Red"
+      },
+      "platform": "steam",
+      "platformId": "1175970",
+      "executables": [
+        {
+          "name": "Hibiscus Red.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1175970/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1175970 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Hibiscus Red.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-27; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:1176470",
       "status": "verified",
       "names": {
@@ -2780,6 +2840,36 @@
         }
       ],
       "lastVerified": "2026-11-13"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1327920",
+      "status": "verified",
+      "names": {
+        "en": "Maestro VR"
+      },
+      "platform": "steam",
+      "platformId": "1327920",
+      "executables": [
+        {
+          "name": "Maestro VR.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1327920/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1327920 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Maestro VR.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-27; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-27"
     },
     {
       "schemaVersion": 1,
@@ -4395,6 +4485,36 @@
         }
       ],
       "lastVerified": "2026-11-13"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:221680",
+      "status": "verified",
+      "names": {
+        "en": "Rocksmith® 2014 Edition REMASTERED LEARN & PLAY"
+      },
+      "platform": "steam",
+      "platformId": "221680",
+      "executables": [
+        {
+          "name": "Rocksmith2014.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/221680/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/221680 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Rocksmith2014.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-27; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-27"
     },
     {
       "schemaVersion": 1,
@@ -6270,6 +6390,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:348950",
+      "status": "verified",
+      "names": {
+        "en": "Ame no Marginal -Rain Marginal-"
+      },
+      "platform": "steam",
+      "platformId": "348950",
+      "executables": [
+        {
+          "name": "Rain marginal.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/348950/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/348950 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Rain marginal.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-27; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:357890",
       "status": "verified",
       "names": {
@@ -6659,6 +6809,36 @@
         }
       ],
       "lastVerified": "2026-11-15"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:375680",
+      "status": "verified",
+      "names": {
+        "en": "Apartment 666"
+      },
+      "platform": "steam",
+      "platformId": "375680",
+      "executables": [
+        {
+          "name": "apartment666.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/375680/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/375680 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is apartment666.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-27; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-27"
     },
     {
       "schemaVersion": 1,
@@ -8603,6 +8783,66 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:588030",
+      "status": "verified",
+      "names": {
+        "en": "Derail Valley"
+      },
+      "platform": "steam",
+      "platformId": "588030",
+      "executables": [
+        {
+          "name": "DerailValley.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/588030/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/588030 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is DerailValley.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-27; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:593070",
+      "status": "verified",
+      "names": {
+        "en": "Digby Extreme"
+      },
+      "platform": "steam",
+      "platformId": "593070",
+      "executables": [
+        {
+          "name": "Digby Extreme.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/593070/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/593070 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Digby Extreme.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-27; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:594050",
       "status": "verified",
       "names": {
@@ -9901,6 +10141,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:746840",
+      "status": "verified",
+      "names": {
+        "en": "Chronicles of Magic: Divided Kingdoms"
+      },
+      "platform": "steam",
+      "platformId": "746840",
+      "executables": [
+        {
+          "name": "ChroniclesofMagic.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/746840/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/746840 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is ChroniclesofMagic.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-27; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:761110",
       "status": "verified",
       "names": {
@@ -11039,6 +11309,36 @@
         }
       ],
       "lastVerified": "2026-11-27"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:928840",
+      "status": "verified",
+      "names": {
+        "en": "Cybarian: The Time Travelling Warrior"
+      },
+      "platform": "steam",
+      "platformId": "928840",
+      "executables": [
+        {
+          "name": "Cybarian.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/928840/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/928840 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Cybarian.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-27; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-27"
     },
     {
       "schemaVersion": 1,
