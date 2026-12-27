@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:814300",
+  "status": "verified",
+  "names": {
+    "en": "Pigeons Attack"
+  },
+  "platform": "steam",
+  "platformId": "814300",
+  "executables": [
+    {
+      "name": "PigeonsAttack.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/814300/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/814300 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is PigeonsAttack.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-28; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-28"
+}
