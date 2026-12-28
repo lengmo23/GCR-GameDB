@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:293260",
+  "status": "verified",
+  "names": {
+    "en": "Card Hunter"
+  },
+  "platform": "steam",
+  "platformId": "293260",
+  "executables": [
+    {
+      "name": "CardHunter.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/293260/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/293260 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is CardHunter.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-29; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-29"
+}

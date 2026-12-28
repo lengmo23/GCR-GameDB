@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:1012880",
+  "status": "verified",
+  "names": {
+    "en": "60 Seconds! Reatomized"
+  },
+  "platform": "steam",
+  "platformId": "1012880",
+  "executables": [
+    {
+      "name": "60SecondsReatomized.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/1012880/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/1012880 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is 60SecondsReatomized.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-29; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-29"
+}
