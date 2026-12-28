@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:1434480",
+  "status": "verified",
+  "names": {
+    "en": "Maitetsu:Last Run!!",
+    "zh-CN": "爱上火车-Last Run!!-"
+  },
+  "platform": "steam",
+  "platformId": "1434480",
+  "executables": [
+    {
+      "name": "MaitetsuLastRun.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/1434480/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/1434480 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is MaitetsuLastRun.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-24; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-24"
+}

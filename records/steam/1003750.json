@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:1003750",
+  "status": "verified",
+  "names": {
+    "en": "她2 : 我还想再见到你   Her2 : I Want To See You Again"
+  },
+  "platform": "steam",
+  "platformId": "1003750",
+  "executables": [
+    {
+      "name": "I Want To See You Again.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/1003750/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/1003750 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is I Want To See You Again.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-24; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-24"
+}

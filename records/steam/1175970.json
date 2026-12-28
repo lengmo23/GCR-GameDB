@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:1175970",
+  "status": "verified",
+  "names": {
+    "en": "Hibiscus Red"
+  },
+  "platform": "steam",
+  "platformId": "1175970",
+  "executables": [
+    {
+      "name": "Hibiscus Red.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/1175970/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/1175970 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Hibiscus Red.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-27; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-27"
+}

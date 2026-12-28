@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:221680",
+  "status": "verified",
+  "names": {
+    "en": "Rocksmith® 2014 Edition REMASTERED LEARN & PLAY"
+  },
+  "platform": "steam",
+  "platformId": "221680",
+  "executables": [
+    {
+      "name": "Rocksmith2014.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/221680/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/221680 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Rocksmith2014.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-27; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-27"
+}

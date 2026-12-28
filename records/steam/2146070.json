@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:2146070",
+  "status": "verified",
+  "names": {
+    "en": "Lorena and the Land of Ruins"
+  },
+  "platform": "steam",
+  "platformId": "2146070",
+  "executables": [
+    {
+      "name": "Lorena and the Land of Ruins.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/2146070/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/2146070 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Lorena and the Land of Ruins.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-28; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-28"
+}
