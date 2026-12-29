@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:910460",
+  "status": "verified",
+  "names": {
+    "en": "Rocket of Whispers: Prologue"
+  },
+  "platform": "steam",
+  "platformId": "910460",
+  "executables": [
+    {
+      "name": "Rocket of Whispers Prologue.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/910460/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/910460 Steam PICS appinfo: common.type=Game, Windows launch entry 1 on the default branch is Rocket of Whispers Prologue.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-30; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-30"
+}

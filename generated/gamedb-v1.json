@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T00:00:00.000Z",
+  "generatedAt": "2026-12-30T00:00:00.000Z",
   "records": [
     {
       "schemaVersion": 1,
@@ -2505,6 +2505,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:1256670",
+      "status": "verified",
+      "names": {
+        "en": "Library Of Ruina"
+      },
+      "platform": "steam",
+      "platformId": "1256670",
+      "executables": [
+        {
+          "name": "LibraryOfRuina.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1256670/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1256670 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is LibraryOfRuina.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-30; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:1260320",
       "status": "verified",
       "names": {
@@ -2715,6 +2745,36 @@
         }
       ],
       "lastVerified": "2026-11-18"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1275350",
+      "status": "verified",
+      "names": {
+        "en": "Ninja Kiwi Archive"
+      },
+      "platform": "steam",
+      "platformId": "1275350",
+      "executables": [
+        {
+          "name": "Ninja Kiwi Archive.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1275350/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1275350 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Ninja Kiwi Archive.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-30; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-30"
     },
     {
       "schemaVersion": 1,
@@ -4099,6 +4159,37 @@
         }
       ],
       "lastVerified": "2026-11-13"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1846040",
+      "status": "verified",
+      "names": {
+        "en": "Anchor Club",
+        "zh-CN": "安科俱乐部"
+      },
+      "platform": "steam",
+      "platformId": "1846040",
+      "executables": [
+        {
+          "name": "AnchorClub.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1846040/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1846040 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is AnchorClub.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-30; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-30"
     },
     {
       "schemaVersion": 1,
@@ -9204,6 +9295,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:588650",
+      "status": "verified",
+      "names": {
+        "en": "Dead Cells"
+      },
+      "platform": "steam",
+      "platformId": "588650",
+      "executables": [
+        {
+          "name": "deadcells.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/588650/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/588650 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is deadcells.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-30; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:593070",
       "status": "verified",
       "names": {
@@ -9805,6 +9926,36 @@
         }
       ],
       "lastVerified": "2026-11-28"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:661940",
+      "status": "verified",
+      "names": {
+        "en": "Regular Human Basketball"
+      },
+      "platform": "steam",
+      "platformId": "661940",
+      "executables": [
+        {
+          "name": "RegularHumanBasketball.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/661940/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/661940 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is RegularHumanBasketball.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-30; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-30"
     },
     {
       "schemaVersion": 1,
@@ -10890,6 +11041,37 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:788100",
+      "status": "verified",
+      "names": {
+        "en": "Neon Abyss",
+        "zh-CN": "霓虹深渊"
+      },
+      "platform": "steam",
+      "platformId": "788100",
+      "executables": [
+        {
+          "name": "NeonAbyss.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/788100/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/788100 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is NeonAbyss.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-30; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:790850",
       "status": "verified",
       "names": {
@@ -10947,6 +11129,36 @@
         }
       ],
       "lastVerified": "2026-12-07"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:794180",
+      "status": "verified",
+      "names": {
+        "en": "PRO FISHING SIMULATOR"
+      },
+      "platform": "steam",
+      "platformId": "794180",
+      "executables": [
+        {
+          "name": "ProFishingSimulator.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/794180/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/794180 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is ProFishingSimulator.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-30; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-30"
     },
     {
       "schemaVersion": 1,
@@ -11218,6 +11430,36 @@
         }
       ],
       "lastVerified": "2026-12-29"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:838630",
+      "status": "verified",
+      "names": {
+        "en": "Deadliest Catch: The Game"
+      },
+      "platform": "steam",
+      "platformId": "838630",
+      "executables": [
+        {
+          "name": "DeadliestCatch.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/838630/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/838630 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is DeadliestCatch.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-30; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-30"
     },
     {
       "schemaVersion": 1,
@@ -11643,6 +11885,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:887370",
+      "status": "verified",
+      "names": {
+        "en": "Element Space"
+      },
+      "platform": "steam",
+      "platformId": "887370",
+      "executables": [
+        {
+          "name": "ElementSpace.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/887370/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/887370 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is ElementSpace.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-30; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:887400",
       "status": "verified",
       "names": {
@@ -11852,6 +12124,36 @@
         }
       ],
       "lastVerified": "2026-11-18"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:910460",
+      "status": "verified",
+      "names": {
+        "en": "Rocket of Whispers: Prologue"
+      },
+      "platform": "steam",
+      "platformId": "910460",
+      "executables": [
+        {
+          "name": "Rocket of Whispers Prologue.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/910460/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/910460 Steam PICS appinfo: common.type=Game, Windows launch entry 1 on the default branch is Rocket of Whispers Prologue.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-30; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2026-12-30"
     },
     {
       "schemaVersion": 1,

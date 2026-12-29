@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:838630",
+  "status": "verified",
+  "names": {
+    "en": "Deadliest Catch: The Game"
+  },
+  "platform": "steam",
+  "platformId": "838630",
+  "executables": [
+    {
+      "name": "DeadliestCatch.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/838630/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/838630 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is DeadliestCatch.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-30; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-30"
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:794180",
+  "status": "verified",
+  "names": {
+    "en": "PRO FISHING SIMULATOR"
+  },
+  "platform": "steam",
+  "platformId": "794180",
+  "executables": [
+    {
+      "name": "ProFishingSimulator.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/794180/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/794180 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is ProFishingSimulator.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-30; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-30"
+}
