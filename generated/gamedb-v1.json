@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T00:00:00.000Z",
+  "generatedAt": "2027-01-01T00:00:00.000Z",
   "records": [
     {
       "schemaVersion": 1,
@@ -589,6 +589,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:1004860",
+      "status": "verified",
+      "names": {
+        "en": "The Secret Order 7: Shadow Breach"
+      },
+      "platform": "steam",
+      "platformId": "1004860",
+      "executables": [
+        {
+          "name": "SecretOrder7.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1004860/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1004860 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is SecretOrder7.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2027-01-01; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:1011000",
       "status": "verified",
       "names": {
@@ -710,6 +740,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:1029110",
+      "status": "verified",
+      "names": {
+        "en": "Trash Time"
+      },
+      "platform": "steam",
+      "platformId": "1029110",
+      "executables": [
+        {
+          "name": "TrashTime.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1029110/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1029110 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is TrashTime.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2027-01-01; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:1029550",
       "status": "verified",
       "names": {
@@ -797,6 +857,37 @@
         }
       ],
       "lastVerified": "2026-12-22"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1037020",
+      "status": "verified",
+      "names": {
+        "en": "ScourgeBringer",
+        "zh-CN": "灾厄逆刃"
+      },
+      "platform": "steam",
+      "platformId": "1037020",
+      "executables": [
+        {
+          "name": "ScourgeBringer.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1037020/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1037020 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is ScourgeBringer.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2027-01-01; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2027-01-01"
     },
     {
       "schemaVersion": 1,
@@ -2032,6 +2123,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:1155120",
+      "status": "verified",
+      "names": {
+        "en": "The Magician's Research"
+      },
+      "platform": "steam",
+      "platformId": "1155120",
+      "executables": [
+        {
+          "name": "The Magicians Research.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1155120/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1155120 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is The Magicians Research.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2027-01-01; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:1158260",
       "status": "verified",
       "names": {
@@ -2837,6 +2958,38 @@
         }
       ],
       "lastVerified": "2026-11-20"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:1295510",
+      "status": "verified",
+      "names": {
+        "en": "DRAGON QUEST® XI S: Echoes of an Elusive Age™ - Definitive Edition",
+        "zh-CN": "勇者斗恶龙XI S 寻觅逝去的时光 - Definitive Edition"
+      },
+      "platform": "steam",
+      "platformId": "1295510",
+      "executables": [
+        {
+          "name": "DRAGON QUEST XI S.exe",
+          "relativePath": "Game/Binaries/Win64/DRAGON QUEST XI S.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1295510/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1295510 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Game/Binaries/Win64/DRAGON QUEST XI S.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2027-01-01; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2027-01-01"
     },
     {
       "schemaVersion": 1,
@@ -4132,6 +4285,37 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:1797630",
+      "status": "verified",
+      "names": {
+        "en": "Dance of Cards",
+        "zh-CN": "卡牌之舞 (Dance of Cards)"
+      },
+      "platform": "steam",
+      "platformId": "1797630",
+      "executables": [
+        {
+          "name": "dance_of_cards.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/1797630/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/1797630 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is dance_of_cards.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2027-01-01; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:1802870",
       "status": "verified",
       "names": {
@@ -5267,6 +5451,36 @@
         }
       ],
       "lastVerified": "2026-12-23"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:2419900",
+      "status": "verified",
+      "names": {
+        "en": "Apartament 1406: Horror"
+      },
+      "platform": "steam",
+      "platformId": "2419900",
+      "executables": [
+        {
+          "name": "Apartament 1406.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/2419900/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/2419900 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Apartament 1406.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2027-01-01; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2027-01-01"
     },
     {
       "schemaVersion": 1,
@@ -6659,6 +6873,36 @@
         }
       ],
       "lastVerified": "2026-11-19"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:324740",
+      "status": "verified",
+      "names": {
+        "en": "The Warlock of Firetop Mountain"
+      },
+      "platform": "steam",
+      "platformId": "324740",
+      "executables": [
+        {
+          "name": "The Warlock of Firetop Mountain.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/324740/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/324740 Steam PICS appinfo: common.type=Game, Windows launch entry 3 on the default branch is The Warlock of Firetop Mountain.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2027-01-01; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2027-01-01"
     },
     {
       "schemaVersion": 1,
@@ -10320,6 +10564,36 @@
     },
     {
       "schemaVersion": 1,
+      "id": "steam:673000",
+      "status": "verified",
+      "names": {
+        "en": "High Hell"
+      },
+      "platform": "steam",
+      "platformId": "673000",
+      "executables": [
+        {
+          "name": "HIGHHELL.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/673000/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/673000 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is HIGHHELL.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2027-01-01; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "schemaVersion": 1,
       "id": "steam:673210",
       "status": "verified",
       "names": {
@@ -12844,6 +13118,37 @@
         }
       ],
       "lastVerified": "2026-11-18"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "steam:977950",
+      "status": "verified",
+      "names": {
+        "en": "A Dance of Fire and Ice",
+        "zh-CN": "冰与火之舞 A Dance of Fire and Ice"
+      },
+      "platform": "steam",
+      "platformId": "977950",
+      "executables": [
+        {
+          "name": "A Dance of Fire and Ice.exe"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "official_store",
+          "source": "https://store.steampowered.com/app/977950/ Steam appdetails: type=game, Windows supported"
+        },
+        {
+          "kind": "platform_metadata",
+          "source": "https://api.steamcmd.net/v1/info/977950 Steam PICS appinfo: common.type=Game, Windows launch entry 2 on the default branch is A Dance of Fire and Ice.exe"
+        },
+        {
+          "kind": "manual_review",
+          "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2027-01-01; pending maintainer merge"
+        }
+      ],
+      "lastVerified": "2027-01-01"
     },
     {
       "schemaVersion": 1,

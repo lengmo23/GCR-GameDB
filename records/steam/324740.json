@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:324740",
+  "status": "verified",
+  "names": {
+    "en": "The Warlock of Firetop Mountain"
+  },
+  "platform": "steam",
+  "platformId": "324740",
+  "executables": [
+    {
+      "name": "The Warlock of Firetop Mountain.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/324740/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/324740 Steam PICS appinfo: common.type=Game, Windows launch entry 3 on the default branch is The Warlock of Firetop Mountain.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2027-01-01; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2027-01-01"
+}

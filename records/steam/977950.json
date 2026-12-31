@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:977950",
+  "status": "verified",
+  "names": {
+    "en": "A Dance of Fire and Ice",
+    "zh-CN": "冰与火之舞 A Dance of Fire and Ice"
+  },
+  "platform": "steam",
+  "platformId": "977950",
+  "executables": [
+    {
+      "name": "A Dance of Fire and Ice.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/977950/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/977950 Steam PICS appinfo: common.type=Game, Windows launch entry 2 on the default branch is A Dance of Fire and Ice.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2027-01-01; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2027-01-01"
+}

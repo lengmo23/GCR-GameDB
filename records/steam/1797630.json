@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:1797630",
+  "status": "verified",
+  "names": {
+    "en": "Dance of Cards",
+    "zh-CN": "卡牌之舞 (Dance of Cards)"
+  },
+  "platform": "steam",
+  "platformId": "1797630",
+  "executables": [
+    {
+      "name": "dance_of_cards.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/1797630/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/1797630 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is dance_of_cards.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2027-01-01; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2027-01-01"
+}

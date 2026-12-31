@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:2419900",
+  "status": "verified",
+  "names": {
+    "en": "Apartament 1406: Horror"
+  },
+  "platform": "steam",
+  "platformId": "2419900",
+  "executables": [
+    {
+      "name": "Apartament 1406.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/2419900/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/2419900 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Apartament 1406.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2027-01-01; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2027-01-01"
+}
