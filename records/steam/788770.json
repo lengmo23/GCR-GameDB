@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:788770",
+  "status": "verified",
+  "names": {
+    "en": "Meteor 60 Seconds!"
+  },
+  "platform": "steam",
+  "platformId": "788770",
+  "executables": [
+    {
+      "name": "Meteor60seconds.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/788770/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/788770 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Meteor60seconds.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-31; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-31"
+}

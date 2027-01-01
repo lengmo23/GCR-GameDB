@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:673000",
+  "status": "verified",
+  "names": {
+    "en": "High Hell"
+  },
+  "platform": "steam",
+  "platformId": "673000",
+  "executables": [
+    {
+      "name": "HIGHHELL.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/673000/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/673000 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is HIGHHELL.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2027-01-01; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2027-01-01"
+}

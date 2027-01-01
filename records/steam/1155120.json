@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:1155120",
+  "status": "verified",
+  "names": {
+    "en": "The Magician's Research"
+  },
+  "platform": "steam",
+  "platformId": "1155120",
+  "executables": [
+    {
+      "name": "The Magicians Research.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/1155120/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/1155120 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is The Magicians Research.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2027-01-01; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2027-01-01"
+}

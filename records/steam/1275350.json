@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:1275350",
+  "status": "verified",
+  "names": {
+    "en": "Ninja Kiwi Archive"
+  },
+  "platform": "steam",
+  "platformId": "1275350",
+  "executables": [
+    {
+      "name": "Ninja Kiwi Archive.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/1275350/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/1275350 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Ninja Kiwi Archive.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2026-12-30; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2026-12-30"
+}

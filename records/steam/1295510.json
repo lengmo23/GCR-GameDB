@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:1295510",
+  "status": "verified",
+  "names": {
+    "en": "DRAGON QUEST® XI S: Echoes of an Elusive Age™ - Definitive Edition",
+    "zh-CN": "勇者斗恶龙XI S 寻觅逝去的时光 - Definitive Edition"
+  },
+  "platform": "steam",
+  "platformId": "1295510",
+  "executables": [
+    {
+      "name": "DRAGON QUEST XI S.exe",
+      "relativePath": "Game/Binaries/Win64/DRAGON QUEST XI S.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/1295510/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/1295510 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is Game/Binaries/Win64/DRAGON QUEST XI S.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2027-01-01; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2027-01-01"
+}
