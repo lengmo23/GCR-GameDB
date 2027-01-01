@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:392890",
+  "status": "verified",
+  "names": {
+    "en": "Trucker 2"
+  },
+  "platform": "steam",
+  "platformId": "392890",
+  "executables": [
+    {
+      "name": "trucker2.exe"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "official_store",
+      "source": "https://store.steampowered.com/app/392890/ Steam appdetails: type=game, Windows supported"
+    },
+    {
+      "kind": "platform_metadata",
+      "source": "https://api.steamcmd.net/v1/info/392890 Steam PICS appinfo: common.type=Game, Windows launch entry 0 on the default branch is trucker2.exe"
+    },
+    {
+      "kind": "manual_review",
+      "source": "AI-assisted review (rule B: PICS launch filename equals candidate), 2027-01-02; pending maintainer merge"
+    }
+  ],
+  "lastVerified": "2027-01-02"
+}
